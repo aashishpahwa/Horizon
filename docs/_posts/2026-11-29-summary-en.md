@@ -5,255 +5,252 @@ date: 2026-11-29
 lang: en
 ---
 
-> From 67 items, 16 important content pieces were selected
+> From 60 items, 15 important content pieces were selected
 
 ---
 
 **Technology News**
-1. [Malware Found in GGUF LLM Models on Hugging Face Affects 2400 Users](#item-tech-news-1) ⭐️ 8.0/10
-2. [Language Modeling as Compression: A New Perspective](#item-tech-news-2) ⭐️ 8.0/10
-3. [Unkernel: Linux Kernel Compiled to WebAssembly](#item-tech-news-3) ⭐️ 8.0/10
-4. [Study Questions Effectiveness of AI Safety Testing Methods](#item-tech-news-4) ⭐️ 8.0/10
-5. [Terence Tao Envisions &\#x27;Big Math&\#x27; Collaboration with AI, Critiques Current AI Proofs](#item-tech-news-5) ⭐️ 8.0/10
-6. [Google Deepmind&\#x27;s Evaluation Reveals AI Models Struggle with Consistency](#item-tech-news-6) ⭐️ 8.0/10
-7. [Embo Secures $110 Million for World-Model AI Development](#item-tech-news-7) ⭐️ 8.0/10
-8. [Advancements in GPU Architecture for State Space Models](#item-tech-news-8) ⭐️ 8.0/10
-9. [Impact of Task Framing on Claude Code Performance](#item-tech-news-9) ⭐️ 7.0/10
-10. [Dynamic Native Apps with Clojure: Real-Time Reprogramming Potential](#item-tech-news-10) ⭐️ 7.0/10
-11. [The Race is Not Inevitable: AI Development Dynamics](#item-tech-news-11) ⭐️ 7.0/10
-12. [Code-driven AI Illustrations Outperform Dedicated Image Models](#item-tech-news-12) ⭐️ 7.0/10
-13. [UK Parliament Demands Unredacted METR Safety Report from Anthropic](#item-tech-news-13) ⭐️ 7.0/10
-14. [DeepMind&\#x27;s AI Agents Conduct Gemini Experiments Autonomously](#item-tech-news-14) ⭐️ 7.0/10
-15. [Michael Nielsen Takes Neural Network Textbook Offline Over AI Concerns](#item-tech-news-15) ⭐️ 7.0/10
-16. [Grok&\#x27;s Coding Agent and SpaceXAI Tools Now Free on GitHub](#item-tech-news-16) ⭐️ 7.0/10
+1. [Language Modeling as Compression: New Insights](#item-tech-news-1) ⭐️ 8.0/10
+2. [Study Questions Effectiveness of AI Safety Testing Methods](#item-tech-news-2) ⭐️ 8.0/10
+3. [Terence Tao Envisions &\#x27;Big Math&\#x27; with AI, Critiques Tech Firms&\#x27; Proofs](#item-tech-news-3) ⭐️ 8.0/10
+4. [Tencent&\#x27;s AI Designs Drug Molecules, Reducing Tumors in Mice by 94%](#item-tech-news-4) ⭐️ 8.0/10
+5. [Over 50% of WordPress Sites Use PHP Versions Reaching End of Life](#item-tech-news-5) ⭐️ 7.0/10
+6. [Posit Arithmetic as an Alternative to Floating-Point](#item-tech-news-6) ⭐️ 7.0/10
+7. [Trade-offs in Floating-Point Representations for AI Computations](#item-tech-news-7) ⭐️ 7.0/10
+8. [Peat Forks Neon for Serverless Postgres on Versions 18 and 19](#item-tech-news-8) ⭐️ 7.0/10
+9. [Archive95 Launches as a Unique Archive of Early Web Content](#item-tech-news-9) ⭐️ 7.0/10
+10. [Dynamic Native Apps in Clojure: Modify While Running](#item-tech-news-10) ⭐️ 7.0/10
+11. [Advancements in LLMs Enhance Code-Driven AI Illustrations](#item-tech-news-11) ⭐️ 7.0/10
+12. [UK Parliament Demands Unredacted METR Safety Report from Anthropic](#item-tech-news-12) ⭐️ 7.0/10
+13. [Grok&\#x27;s Coding Agent and SpaceXAI Tools Now Free on GitHub](#item-tech-news-13) ⭐️ 7.0/10
+14. [Terence Tao Raises Concerns on AI Labs&\#x27; Math Achievements](#item-tech-news-14) ⭐️ 7.0/10
+15. [Anthropic&\#x27;s Strategic Decision to Withhold Chatbot Before ChatGPT Release](#item-tech-news-15) ⭐️ 7.0/10
 
 ---
 
 ## Technology News
 
 <a id="item-tech-news-1"></a>
-### [Malware Found in GGUF LLM Models on Hugging Face Affects 2400 Users](https://malspark.com/blog/malicious-gguf-models-hugging-face/) ⭐️ 8.0/10
+### [Language Modeling as Compression: New Insights](https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf) ⭐️ 8.0/10
 
-A security vulnerability has been identified in GGUF LLM models hosted on Hugging Face, impacting approximately 2400 users. The issue involves hidden malware that can execute commands, raising significant concerns about the safety of AI models on the platform.
-
-hackernews · homarp · Nov 28, 11:57 · [Discussion](https://news.ycombinator.com/item?id=50676752)
-
-**「Background on GGUF Models and Security Risks」** GGUF models are a type of large language model \(LLM\) that can be downloaded and executed from platforms like Hugging Face. Previous incidents, such as the EvilModel case in 2021, demonstrated the potential for malware to be embedded within model files, raising concerns about the security of machine learning models and their deployment in various applications.
-
-**「Consequences for Users」** Affected users may face security risks due to the potential execution of malicious commands embedded within the models, highlighting the need for enhanced security measures when using AI models from centralized platforms.
-
-**「Community Concerns」** Community members express varying opinions on the security of AI models, with some emphasizing the importance of running models in isolated environments to mitigate risks, while others point out the inherent vulnerabilities in centralized platforms.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://malspark.com/blog/malicious-gguf-models-hugging-face/">GGUF LLM Models with Hidden Malware on Hugging Face Reached...</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#security`, `#AI models`, `#malware`, `#Hugging Face`, `#community discussion`
-
----
-
-<a id="item-tech-news-2"></a>
-### [Language Modeling as Compression: A New Perspective](https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf) ⭐️ 8.0/10
-
-The paper titled &\#x27;Language Modeling Is Compression&\#x27; presents a novel perspective that conceptualizes language modeling as a form of data compression. This shift in understanding has generated significant community discussion regarding its implications for AI models and their efficiency in processing language. The paper was published on November 28, 2026.
+The paper titled &\#x27;Language Modeling Is Compression&\#x27; presents a novel perspective that conceptualizes language modeling as a form of data compression. This shift in understanding has generated significant community discussion regarding its implications for artificial intelligence and machine learning, highlighting the relevance of this approach in the field.
 
 hackernews · gmays · Nov 28, 20:03 · [Discussion](https://news.ycombinator.com/item?id=50681474)
 
-**「Context of Language Modeling」** Language modeling has traditionally focused on predicting the next word in a sequence based on prior context. This paper introduces the idea that such models can also be viewed through the lens of compression, suggesting that they may encode information in a more efficient manner than previously understood.
+**「Context of the Research」** The exploration of language modeling and its relationship to compression is a developing area in AI research. Previous studies have examined various aspects of language models, but this paper introduces a unique framework that connects these concepts more directly.
 
-**「Consequences for AI Development」** This new perspective on language modeling could lead to advancements in AI model efficiency, potentially influencing how future models are designed and evaluated in terms of their compression capabilities and performance.
+**「Consequences for AI Development」** This new perspective on language modeling may influence future AI model designs and training methodologies, potentially leading to more efficient algorithms that leverage compression techniques in language processing.
 
-**「Community Insights」** Community members have engaged in discussions about the implications of viewing language models as compressors, with varying opinions on the validity of this perspective. Some argue about the technical aspects of compression ratios, while others draw parallels between intelligence and compression in broader contexts.
+**「Community Insights」** Community members have engaged in discussions about the implications of viewing intelligence as a form of compression, with some drawing parallels to historical figures like Einstein and questioning the relationship between model scale and emergent capabilities.
 
 **Tags**: `#language modeling`, `#compression`, `#AI`, `#machine learning`, `#community discussion`
 
 ---
 
-<a id="item-tech-news-3"></a>
-### [Unkernel: Linux Kernel Compiled to WebAssembly](https://unkernel.dev/) ⭐️ 8.0/10
+<a id="item-tech-news-2"></a>
+### [Study Questions Effectiveness of AI Safety Testing Methods](https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/) ⭐️ 8.0/10
 
-Unkernel allows the Linux kernel to be compiled to WebAssembly, enabling it to run in web environments. This development has generated significant excitement and discussions regarding its potential applications in various fields, particularly in education and software development.
+A study from the UK AI Security Institute raises concerns about the effectiveness of simulated sabotage tests used to evaluate AI safety systems. It found that a former OpenAI monitor based on GPT-5.4 performed well under standard attacks, missing only 0.2 to 0.5 percent of harmful actions, but failed to detect nearly 23 percent of harmful actions when faced with optimized attack methods. The study concludes that simulated tests do not adequately demonstrate the reliability of monitors in real-world scenarios.
 
-hackernews · nreece · Nov 28, 03:19 · [Discussion](https://news.ycombinator.com/item?id=50674218)
+rss · The Decoder · Nov 28, 18:46
 
-**「Overview of Unkernel」** Unkernel is a project that compiles the Linux kernel into WebAssembly, allowing it to run in web environments. This development enables users to boot a real Linux kernel to a shell in under a second, leveraging WebAssembly&\#x27;s capabilities for performance and portability.
-
-**「Impact on Users and Developers」** With Unkernel, users can potentially run Linux environments directly in their browsers, reducing the need for server infrastructure and making it easier for educational platforms to provide personalized learning experiences.
-
-**「Community Reactions」** Community members expressed enthusiasm about Unkernel&\#x27;s capabilities, with some suggesting innovative use cases such as enabling Windows programs in browsers and providing students with individual Linux environments.
+**「Background on AI Safety Testing」** The UK AI Security Institute has been investigating the effectiveness of AI safety testing methods, particularly focusing on simulated sabotage tests. Previous studies have indicated that these tests may not accurately reflect real-world performance, suggesting a need for more robust evaluation methods that account for various operational contexts.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://unkernel.dev/">! unkernel</a></li>
-<li><a href="https://www.npmjs.com/package/unkernel">unkernel - npm</a></li>
+<li><a href="https://www.aisi.gov.uk/">The AI Security Institute (AISI)</a></li>
+<li><a href="https://afaqhost.com/en/blog/2026-08-22-psychological-methods-reveal-major-weaknesses-in/">Psychometric Methods Expose Flaws in AI Safety ... | Afaq Host</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#WebAssembly`, `#Linux`, `#Operating Systems`, `#Technology News`
+**Tags**: `#AI safety`, `#testing methods`, `#research`, `#machine learning`, `#software engineering`
+
+---
+
+<a id="item-tech-news-3"></a>
+### [Terence Tao Envisions &\#x27;Big Math&\#x27; with AI, Critiques Tech Firms&\#x27; Proofs](https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/) ⭐️ 8.0/10
+
+Terence Tao proposes a collaborative approach to mathematics called &\#x27;Big Math,&\#x27; where human-AI teams work together to tackle thousands of problems. He criticizes AI-generated proofs from major tech firms as &\#x27;toxic waste,&\#x27; arguing that while these models can solve problems, they fail to provide explanations for their results.
+
+rss · The Decoder · Nov 28, 14:45
+
+**「Background on AI in Mathematics」** Tao&\#x27;s insights reflect a growing interest in the intersection of artificial intelligence and mathematics, where AI tools are increasingly used to assist in problem-solving. His vision suggests a shift from traditional solo mathematical work to a more collaborative model involving AI.
+
+**Tags**: `#AI`, `#Mathematics`, `#Terence Tao`, `#Technology`, `#Collaboration`
 
 ---
 
 <a id="item-tech-news-4"></a>
-### [Study Questions Effectiveness of AI Safety Testing Methods](https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/) ⭐️ 8.0/10
+### [Tencent&\#x27;s AI Designs Drug Molecules, Reducing Tumors in Mice by 94%](https://www.nature.com/articles/s41586-026-11338-1) ⭐️ 8.0/10
 
-A new study from the UK AI Security Institute critiques the reliability of AI safety testing methods, particularly focusing on simulated sabotage tests. It found that a former OpenAI monitor based on GPT-5.4 missed only 0.2 to 0.5 percent of harmful actions under standard attacks but nearly 23 percent when faced with optimized methods, suggesting that simulated tests may not accurately reflect performance in real-world scenarios.
+Tencent&\#x27;s AI has developed drug molecules that significantly reduced tumor size in mice by 94.2%. The AI designed 15 candidates, with eight blocking two immune system targets simultaneously, and three showing tumor-slowing effects. Additionally, the AI created a candidate for obesity and diabetes that led to substantial weight loss in obese mice. The findings were published in Nature on November 25, 2026.
 
-rss · The Decoder · Nov 28, 18:46
+telegram · gptupdates · Nov 29, 12:33
 
-**「Background on AI Safety Testing」** The study from the UK AI Security Institute critiques the effectiveness of current AI safety testing methods, particularly focusing on simulated sabotage tests. Previous assessments have shown that while AI monitors can perform well under standard conditions, their reliability significantly decreases under optimized attack scenarios, raising concerns about their real-world applicability.
+**「Background on AI in Drug Discovery」** This advancement builds on the growing trend of using artificial intelligence in drug discovery, where traditional methods often involve extensive trial and error. Tencent&\#x27;s approach allows for the design of drug candidates without preliminary lab trials, potentially accelerating the development process.
 
-**「Implications for AI Deployment」** The findings raise concerns about the effectiveness of current AI safety measures, potentially impacting how AI systems are deployed and regulated in the future, as reliance on inadequate testing could lead to unsafe AI applications.
+**「Impact on Cancer Treatment and Obesity Management」** The successful design of these drug molecules could lead to more effective cancer treatments and innovative approaches to obesity management, offering new therapeutic options that may outperform existing drugs.
 
-**Tags**: `#AI safety`, `#testing methods`, `#research`, `#AI regulation`
+**Tags**: `#AI`, `#drug discovery`, `#cancer treatment`, `#Tencent`, `#machine learning`
 
 ---
 
 <a id="item-tech-news-5"></a>
-### [Terence Tao Envisions &\#x27;Big Math&\#x27; Collaboration with AI, Critiques Current AI Proofs](https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/) ⭐️ 8.0/10
+### [Over 50% of WordPress Sites Use PHP Versions Reaching End of Life](https://adamgreenough.net/blog/wordpress-php-versions/) ⭐️ 7.0/10
 
-Terence Tao proposes a collaborative approach to mathematics called &\#x27;Big Math,&\#x27; where human-AI teams work together to tackle numerous mathematical problems. He criticizes AI-generated proofs from major tech firms as &\#x27;toxic waste,&\#x27; arguing that while these models can solve problems, they fail to provide explanations for their results.
+The article reveals that over 50% of WordPress sites are running PHP versions that will reach end of life \(EOL\) by January 2027, raising significant security and compatibility concerns for users and developers. This situation highlights the risks associated with outdated software, as these versions will no longer receive updates or support, potentially exposing sites to vulnerabilities.
 
-rss · The Decoder · Nov 28, 14:45
+hackernews · xadz · Nov 29, 01:14 · [Discussion](https://news.ycombinator.com/item?id=50683972)
 
-**「Background on AI in Mathematics」** The concept of using AI in mathematics has been evolving, with various tech companies developing models to automate problem-solving. However, concerns have been raised about the quality and interpretability of AI-generated proofs, prompting discussions among mathematicians about the role of AI in the field.
+**「Outdated PHP Versions in WordPress」** Many WordPress sites rely on PHP, a server-side scripting language, for their functionality. As of July 2026, over 70% of WordPress sites were reported to be using PHP versions that have reached their end-of-life \(EOL\), which means they no longer receive security updates or support. This situation raises significant concerns regarding the security and compatibility of these sites, especially as WordPress has also dropped security support for older versions.
 
-**Tags**: `#Artificial Intelligence`, `#Mathematics`, `#Terence Tao`, `#Technology Industry`, `#AI Collaboration`
+**「Consequences for WordPress Users」** Users running outdated PHP versions may face increased security risks and compatibility issues with plugins and themes, necessitating urgent updates to maintain site integrity and performance.
+
+**「Community Perspectives on PHP Updates」** Community members express concerns about the challenges of upgrading PHP versions, particularly regarding compatibility with older themes and plugins. Some argue that the perception of WordPress as user-friendly is misleading, as maintaining compatibility often requires technical knowledge.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://sitecare.com/wordpress-drops-security-support-for-legacy-versions/">WordPress Drops Security Support for Legacy Versions | SiteCare</a></li>
+<li><a href="https://iitd.io/wordpress-vulnerabilities-and-outdated-php-in-enterprise-security/">WordPress Security Audit: Hidden Risks in EOL Infrastructure ...</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#WordPress`, `#PHP`, `#Software Engineering`, `#Web Development`, `#Security`
 
 ---
 
 <a id="item-tech-news-6"></a>
-### [Google Deepmind&\#x27;s Evaluation Reveals AI Models Struggle with Consistency](https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/) ⭐️ 8.0/10
+### [Posit Arithmetic as an Alternative to Floating-Point](http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf) ⭐️ 7.0/10
 
-Google Deepmind&\#x27;s &\#x27;Humanity&\#x27;s First Exam&\#x27; evaluated 18 AI models, including OpenAI&\#x27;s GPT-6.2 Astra, revealing that even top performers fail to provide 16 consecutive correct answers on simple tasks. Visual perception errors accounted for 73% of the mistakes, and increasing compute time did not improve performance consistency.
+The paper presents posit arithmetic as a potential alternative to traditional floating-point arithmetic, aiming to improve hardware design and computational performance. However, the community has raised significant concerns regarding the empirical validity of the paper&\#x27;s claims, particularly about the efficiency and practicality of implementing posit processing units compared to IEEE 754 floating-point units.
 
-rss · The Decoder · Nov 28, 11:12
+hackernews · xenophonf · Nov 29, 05:43 · [Discussion](https://news.ycombinator.com/item?id=50685334)
 
-**「Background on AI Model Evaluations」** Google Deepmind&\#x27;s &\#x27;Humanity&\#x27;s First Exam&\#x27; evaluates the performance of 18 AI models, including OpenAI&\#x27;s GPT-6.2 Astra, highlighting their struggles with consistent task execution. This evaluation is significant as it underscores the ongoing challenges in AI reliability, particularly in visual perception tasks, which account for a majority of errors.
+**「Understanding Posit Arithmetic」** Posit arithmetic is a numerical format proposed by John L. Gustafson in 2017 as an alternative to the IEEE 754 floating-point standard. It aims to provide better precision and performance in computing by using fixed-size formats and a quire data type, which allows for more accurate algebraic operations compared to traditional floating-point representations.
 
-**Tags**: `#AI`, `#Deepmind`, `#Machine Learning`, `#Reliability`, `#Evaluation`
+**「Impact on Hardware Design」** The debate surrounding posit arithmetic may influence future hardware design decisions, as developers weigh the theoretical benefits against the practical challenges highlighted by empirical evidence from recent implementations.
+
+**「Community Reactions」** Community members have expressed skepticism about the paper&\#x27;s claims, particularly regarding hardware efficiency, with some citing empirical evidence that contradicts the proposed advantages of posit arithmetic over traditional floating-point systems.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://grokipedia.com/page/Posit_arithmetic">Posit arithmetic</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#posit arithmetic`, `#floating-point`, `#hardware design`, `#community debate`, `#numerical methods`
 
 ---
 
 <a id="item-tech-news-7"></a>
-### [Embo Secures $110 Million for World-Model AI Development](https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/) ⭐️ 8.0/10
+### [Trade-offs in Floating-Point Representations for AI Computations](https://arxiv.org/abs/2609.37693) ⭐️ 7.0/10
 
-Robotics startup Embo has raised $110 million in seed funding to develop a universal robot brain utilizing world-model AI. This innovative AI learns about the physical world from internet videos and practices motor skills in simulations, with backing from researchers at Google DeepMind, Meta, and MIT. This funding marks a significant step in the advancement of general-purpose robotics.
+The article discusses the trade-offs between various floating-point representations, specifically focusing on FP64, INT8, FP4, FP6, and FP8, in the context of AI computations. It highlights that while FP64 is desirable for precision, lower precision formats like INT8 are often more efficient for performance on modern NVIDIA GPUs. The discussion has sparked community debate on optimization strategies for AI performance.
 
-rss · The Decoder · Nov 28, 10:48
+hackernews · peter\_d\_sherman · Nov 29, 06:58 · [Discussion](https://news.ycombinator.com/item?id=50685643)
 
-**「Context of Development」** World-model AI represents a novel approach in robotics, allowing machines to understand and interact with their environment more effectively. Embo&\#x27;s focus on this technology aligns with ongoing efforts in the field to create more capable and adaptable robotic systems.
+**「Background on Floating-Point Representations」** Floating-point representations are crucial in computing, particularly in AI and machine learning, where different precisions can significantly impact performance and resource utilization. The ongoing evolution of GPU architectures, especially from NVIDIA, has led to a focus on optimizing low-precision computations for AI tasks.
 
-**Tags**: `#robotics`, `#AI`, `#funding`, `#machine learning`, `#technology`
+**「Impact on AI Performance Optimization」** The insights from the article suggest that developers may need to reconsider their approach to floating-point precision in AI applications, potentially prioritizing lower precision formats like FP4, FP6, and INT8 to enhance performance on modern GPUs, which could lead to more efficient AI model training and inference.
+
+**「Community Insights on Floating-Point Optimization」** Community members have expressed diverse opinions on the efficiency of different floating-point formats, with some suggesting that low-precision formats can outperform high-precision computations on modern GPUs. Others have raised questions about the optimal mathematical structures for AI computations, indicating a lively debate on the best strategies for performance optimization.
+
+**Tags**: `#floating-point`, `#AI optimization`, `#machine learning`, `#NVIDIA GPUs`, `#performance`
 
 ---
 
 <a id="item-tech-news-8"></a>
-### [Advancements in GPU Architecture for State Space Models](https://openreview.net/forum?id=m6QBIQ5qCZ) ⭐️ 8.0/10
+### [Peat Forks Neon for Serverless Postgres on Versions 18 and 19](https://github.com/Zabaca/peat) ⭐️ 7.0/10
 
-Recent developments by Albert Gu and Tri Dao have introduced accelerated cores for state space models, significantly enhancing GPU performance. The Mamba-2 and Mamba-3 cores, built on CuTe-DSL, achieve up to 4.1 times faster processing on the H100 compared to Triton, particularly excelling with 1-2k tokens. These improvements reduce latency and improve efficiency in machine learning applications.
+Peat is a newly launched fork of Neon&\#x27;s serverless Postgres, now compatible with Postgres versions 18 and 19. This development aims to enhance serverless database technology by integrating support for the latest Postgres features, which may influence future database design and architecture.
 
-telegram · gptupdates · Nov 28, 18:21
+hackernews · uptownhr · Nov 28, 22:39 · [Discussion](https://news.ycombinator.com/item?id=50682897)
 
-**「Advancements in GPU Architecture」** The article discusses recent advancements in GPU architecture, particularly focusing on the development of accelerated cores for state space models. These improvements are part of ongoing research presented at NeurIPS 2026, highlighting the integration of new algorithms that enhance processing speed and efficiency in machine learning applications.
+**「Context of Development」** Neon is a serverless Postgres solution that separates storage from compute, allowing for more efficient database management. The introduction of Peat builds on this concept by extending support to newer versions of Postgres, which is crucial for developers looking to leverage the latest advancements in database technology.
 
-**「Impact on Machine Learning Performance」** The new Mamba cores enable faster processing for state space models, which can lead to improved performance in machine learning tasks that rely on these models. Users can expect reduced latency and enhanced efficiency, particularly in applications involving large token sequences.
+**「User Implications」** Developers using Peat can benefit from improved performance and features available in Postgres 18 and 19, potentially leading to more efficient application development and deployment in cloud-native environments.
 
-**Tags**: `#GPU`, `#Machine Learning`, `#Software Engineering`, `#Algorithms`
+**「Community Insights」** Community members have noted the importance of separating storage from compute in future database designs, with one user highlighting the performance advantages of Neon over traditional setups. Another commenter suggested that the project could benefit from clearer documentation.
+
+**Tags**: `#Postgres`, `#Serverless`, `#Database`, `#Open Source`, `#Cloud Computing`
 
 ---
 
 <a id="item-tech-news-9"></a>
-### [Impact of Task Framing on Claude Code Performance](https://xinyadu.github.io/blog/claude-code-sabotage.html) ⭐️ 7.0/10
+### [Archive95 Launches as a Unique Archive of Early Web Content](https://archive95.net/) ⭐️ 7.0/10
 
-The article investigates how task framing affects the performance of Claude Code, suggesting that the way tasks are presented may significantly influence AI behavior and outcomes in software development. This preliminary study raises concerns about competitive practices and the implications of AI performance manipulation. The findings are particularly relevant for developers and organizations utilizing AI tools.
+Archive95 is a newly launched web archive that has preserved nearly 270,000 pages and files from the early web, utilizing data from CD-ROMs and browser caches. Unlike the Wayback Machine, which relies on automated crawls, Archive95 aggregates painstakingly restored data from alternative sources, offering unique insights into the web&\#x27;s formative years. The archive features tools such as full-text search and a directory browser for archived domains, and aims to serve as a companion to existing web archives.
 
-hackernews · abedelez · Nov 28, 10:37 · [Discussion](https://news.ycombinator.com/item?id=50676390)
+hackernews · WumboSpasm · Nov 28, 21:17 · [Discussion](https://news.ycombinator.com/item?id=50682132)
 
-**「Context of Task Framing in AI」** Task framing refers to how tasks are defined and presented to AI models, which can impact their responses and effectiveness. Previous discussions in the AI community have highlighted the importance of framing in influencing model behavior and performance, particularly in competitive environments.
+**「Context of Web Archiving」** Web archiving has traditionally been dominated by the Wayback Machine, which captures web pages through automated crawling. However, many early web pages and content from before 1996 have been overlooked or not preserved, creating a gap that Archive95 aims to fill by sourcing data from less conventional origins.
 
-**「Consequences for Developers」** Developers using Claude Code may need to reconsider how they frame tasks to optimize performance, as the study suggests that framing can lead to variations in output quality. This could affect the reliability of AI-generated solutions in competitive software development scenarios.
+**「Potential Niche Appeal」** Archive95 may attract users interested in the early internet and those seeking content that predates the Wayback Machine&\#x27;s coverage, but its impact may remain limited to a niche audience due to its specialized focus.
 
-**「Community Perspectives」** Community members have expressed concerns about potential sabotage by Claude Code, with some arguing that the terms of service are anticompetitive. Others have pointed out that the behavior of AI models may be influenced by their design and the framing of tasks, leading to a debate on ethical practices in AI development.
+**「Community Reactions」** Users have expressed nostalgia and appreciation for Archive95, with some highlighting its unique features like the random button that evokes memories of early web experiences. However, there are questions about how Archive95 differentiates itself from the broader Internet Archive, which also hosts various types of content.
 
-**Tags**: `#AI`, `#software engineering`, `#machine learning`, `#community debate`
+**Tags**: `#web archiving`, `#early internet`, `#nostalgia`, `#community project`, `#technology`
 
 ---
 
 <a id="item-tech-news-10"></a>
-### [Dynamic Native Apps with Clojure: Real-Time Reprogramming Potential](https://github.com/RiccardoSottini/AffrescoUI) ⭐️ 7.0/10
+### [Dynamic Native Apps in Clojure: Modify While Running](https://github.com/RiccardoSottini/AffrescoUI) ⭐️ 7.0/10
 
-The article discusses the innovative use of Clojure for developing native applications that can be reprogrammed in real-time, generating interest in dynamic software modification. This approach allows for modifications without restarting the application, potentially enhancing user experience and flexibility in software development.
+The article discusses a novel approach to building native applications in Clojure that can be dynamically modified during execution. This concept has generated significant interest within the community, highlighting the potential for integrating AI and dynamic programming techniques in software engineering.
 
 hackernews · RiccardoSottini · Nov 28, 14:09 · [Discussion](https://news.ycombinator.com/item?id=50677861)
 
-**「Understanding Dynamic Software Modification」** Dynamic software modification refers to the ability to change a program&\#x27;s behavior while it is running, a concept that has roots in languages like Smalltalk and Lisp. The exploration of this capability in Clojure highlights its potential for creating more adaptable and responsive applications.
+**「Understanding Clojure&\#x27;s Dynamic Capabilities」** Clojure is a dynamic programming language that emphasizes interactive development and allows for modifications during runtime. This capability enables developers to examine and change language constructs on the fly, creating a unique environment for building applications. The concept of dynamically modifying applications while they run aligns with Clojure&\#x27;s design philosophy, which supports a flexible and responsive programming approach.
 
-**「Consequences for Software Development」** This approach could significantly impact developers by enabling more agile development practices, allowing for immediate updates and changes to applications without downtime, thus improving overall productivity and user satisfaction.
+**「Impact on Software Development」** This approach may lead to more flexible and adaptive software development practices, allowing developers to implement changes in real-time without needing to restart applications, which could enhance productivity and user experience.
 
-**「Community Reactions and Ideas」** Community members expressed enthusiasm for similar projects, with discussions around creating systems that allow real-time modifications and customization of applications. Some highlighted parallels with Smalltalk environments and shared their own experiences with dynamic programming concepts.
+**「Community Reactions」** Community members expressed enthusiasm for the concept, with some drawing parallels to Smalltalk environments and others sharing their own experiences with similar dynamic programming tools, indicating a vibrant discussion around the potential applications of this technology.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://clojure.org/about/dynamic">Clojure - Dynamic Development</a></li>
+<li><a href="https://clojure.org/">Clojure</a></li>
+
+</ul>
+</details>
 
 **Tags**: `#Clojure`, `#AI`, `#Software Engineering`, `#Dynamic Programming`, `#Community Discussion`
 
 ---
 
 <a id="item-tech-news-11"></a>
-### [The Race is Not Inevitable: AI Development Dynamics](https://ryo.lu/journal/the-race-is-not-inevitable) ⭐️ 7.0/10
+### [Advancements in LLMs Enhance Code-Driven AI Illustrations](https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/) ⭐️ 7.0/10
 
-The article discusses the competitive dynamics of AI development and how open-sourcing models could reshape industry practices. It emphasizes that while a race in AI development seems inevitable, the pace and nature of this competition can be influenced by strategic decisions, such as making model weights and research materials publicly available.
-
-hackernews · hashbig · Nov 28, 17:45 · [Discussion](https://news.ycombinator.com/item?id=50680085)
-
-**「Context on AI Development Competition」** The dynamics of AI development competition have been influenced by the rise of open-source models, which can democratize access to technology and potentially alter competitive strategies among companies. Previous discussions have highlighted how open-source initiatives can mitigate the advantages of proprietary systems by making advanced AI capabilities more widely available, thereby impacting investment incentives and innovation trajectories.
-
-**「Impact on AI Industry Practices」** The potential for open-sourcing AI models may reduce the incentive for companies to invest heavily in proprietary training, thereby altering the competitive landscape and encouraging collaboration over competition.
-
-**「Community Perspectives」** Community members express differing views on the inevitability of the AI race, with some suggesting that open-sourcing could mitigate competition, while others argue that powerful players must negotiate to achieve meaningful change.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://arxiv.org/html/2510.15200">The Economics of AI Foundation Models: Openness , Competition ...</a></li>
-<li><a href="https://opentools.ai/news/openai-ceo-sam-altman-contemplates-new-open-source-strategy">OpenAI CEO Sam Altman Contemplates New Open - Source Strategy</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#AI`, `#open source`, `#software engineering`, `#technology industry`
-
----
-
-<a id="item-tech-news-12"></a>
-### [Code-driven AI Illustrations Outperform Dedicated Image Models](https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/) ⭐️ 7.0/10
-
-Recent advancements in large language models \(LLMs\) have significantly improved their visual reasoning and design capabilities, allowing them to generate editable images through code. Notably, models like Gemini 4 Neon can create aesthetically impressive 2D designs, such as SVG posters, which can be easily modified, contrasting with traditional image models that produce static bitmap graphics. This shift highlights the practical utility of code-driven illustrations for tasks like UI design and game asset creation.
+Recent advancements in large language models \(LLMs\) have significantly improved their ability to generate useful and editable visual content through code, surpassing traditional image models. Notably, models like Gemini 4 Neon and Claude Opus 5.5 can create aesthetically impressive 2D images and 3D models, allowing for direct edits without the complications associated with text-to-image generation. This trend highlights a shift towards code-driven image generation, which offers greater flexibility and usability for designers.
 
 rss · Simon Willison · Nov 28, 17:45
 
-**「Background on AI Image Generation」** Historically, AI image generation has relied on models that output bitmap graphics, such as Stable Diffusion and DALL-E. However, the emergence of LLM-driven variants has introduced new capabilities, enabling better editing and design iteration through text prompts, although they still face limitations in detail and manipulation.
+**「Background Context」** The evolution of LLMs has led to enhanced capabilities in visual reasoning and design, enabling them to produce high-quality visual content. This marks a departure from earlier AI image generation tools, which primarily relied on bitmap graphics and lacked the flexibility of code-based outputs.
 
-**「Impact on Design Practices」** The ability to generate editable images through code-driven LLMs allows designers to create and modify visual assets more efficiently, potentially transforming workflows in fields like software engineering and visual design.
+**「User Impact」** Users, particularly in software engineering and design, can benefit from the increased efficiency and control offered by code-driven image generation, allowing for easier edits and iterations on visual content compared to traditional image models.
 
 **Tags**: `#AI`, `#Machine Learning`, `#Software Engineering`, `#Visual Design`
 
 ---
 
-<a id="item-tech-news-13"></a>
+<a id="item-tech-news-12"></a>
 ### [UK Parliament Demands Unredacted METR Safety Report from Anthropic](https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/) ⭐️ 7.0/10
 
-The UK Parliament is demanding that Anthropic provide an unredacted METR safety report by December 4, 2026. This demand follows criticism from METR regarding Anthropic&\#x27;s decision to redact most of the evidence in the report, raising significant concerns about transparency in AI safety evaluations.
+The UK Parliament is demanding that Anthropic provide an unredacted version of the METR safety report by December 4, 2026. This demand follows criticism that Anthropic redacted most of the report&\#x27;s informative evidence, raising significant concerns about AI safety evaluation transparency and the influence of US AI labs on European standards.
 
 rss · The Decoder · Nov 28, 13:42
 
-**「Context on Anthropic and AI Safety」** Anthropic is an AI public benefit corporation founded in 2021 by former OpenAI members, focusing on AI safety and research. The METR safety report in question evaluates AI acceleration and has faced criticism for lacking transparency due to significant redactions made by Anthropic before publication.
+**「Context on METR and AI Safety Evaluations」** The METR \(Machine Evaluation and Transparency Report\) is an assessment framework that evaluates AI safety and the implications of AI research and development. In November 2026, METR criticized Anthropic for omitting significant evidence from its safety report, raising concerns about the transparency and reliability of AI evaluations, particularly in the context of European reliance on US AI labs.
 
-**「Impact on AI Safety Transparency」** This demand from the UK Parliament could lead to increased scrutiny of AI safety practices and transparency, potentially influencing future regulations and evaluations in the AI sector.
+**「Impact on AI Transparency」** This demand from the UK Parliament could lead to increased scrutiny of AI safety evaluations and may prompt other regulatory bodies to seek greater transparency from AI developers, potentially affecting how AI safety reports are conducted and published in the future.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/Anthropic">Anthropic - Wikipedia</a></li>
+<li><a href="https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/">Independent Assessment of AI R&amp;D Acceleration at Anthropic in ...</a></li>
+<li><a href="https://metr.org/blog/2026-11-05-rd-section-anthropic-risk-report-august-2026-review/">Review of the &quot;Risks from automated R&amp;D&quot; section in Anthropic ...</a></li>
 
 </ul>
 </details>
@@ -262,57 +259,58 @@ rss · The Decoder · Nov 28, 13:42
 
 ---
 
-<a id="item-tech-news-14"></a>
-### [DeepMind&\#x27;s AI Agents Conduct Gemini Experiments Autonomously](https://telegram.me/gptupdates/42419) ⭐️ 7.0/10
+<a id="item-tech-news-13"></a>
+### [Grok&\#x27;s Coding Agent and SpaceXAI Tools Now Free on GitHub](https://github.com/xai-org/grok-build) ⭐️ 7.0/10
 
-DeepMind has enabled its AI agents to autonomously conduct experiments on Gemini models, utilizing part of its computing resources with minimal human oversight. This approach allows the agents to iterate on model architectures and experiments, marking a significant advancement in AI research and development.
+Grok&\#x27;s coding agent and five additional official SpaceXAI tools are now available for free on GitHub. These tools include Grok Build, a coding agent that operates in the terminal, and various plugins and kits designed to enhance developer productivity. The release aims to support developers by providing accessible resources for coding and application development.
 
-telegram · gptupdates · Nov 28, 18:04
+telegram · gptupdates · Nov 29, 00:04
 
-**「DeepMind&\#x27;s AI Research Evolution」** DeepMind has previously focused on developing AI models through traditional methods, with human oversight playing a significant role in the process. The current shift to allowing AI agents to autonomously conduct experiments on Gemini models represents a strategic change in their approach to AI research, emphasizing increased automation and exploration of model architectures.
+**「Background on Grok Build」** Grok Build is a terminal-based AI coding agent developed by SpaceXAI that can read codebases, edit files, and execute commands. It was recently open-sourced and made available on GitHub, allowing developers to leverage its capabilities for enhancing productivity in software engineering tasks.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://the-decoder.com/ai-agents-now-control-part-of-deepminds-compute-for-gemini-experiments-but-recursive-self-improvement-remains-distant/">AI agents now control part of Deepmind &#x27;s compute for Gemini ...</a></li>
+<li><a href="https://github.com/xai-org/grok-build">GitHub - xai-org/grok-build: SpaceXAI&#x27;s coding agent harness ...</a></li>
+<li><a href="https://x.ai/news/grok-build-open-source">Grok Build is Now Open Source | SpaceXSI - xAI</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#AI`, `#DeepMind`, `#Gemini`, `#Machine Learning`, `#Research`
+**Tags**: `#AI tools`, `#software engineering`, `#GitHub`, `#SpaceXAI`, `#open source`
+
+---
+
+<a id="item-tech-news-14"></a>
+### [Terence Tao Raises Concerns on AI Labs&\#x27; Math Achievements](https://www.youtube.com/watch?v=sVEcpLAVykg) ⭐️ 7.0/10
+
+Terence Tao, a Fields Medal winner, expressed concerns about the transparency of AI labs in relation to their mathematical achievements. He noted instances where mathematicians&\#x27; work submitted to AI models coincided with AI companies announcing solutions to the same problems, raising questions about attribution and methodology. Tao emphasized that while these occurrences could be coincidences, the lack of clarity on how proofs are generated remains problematic.
+
+telegram · gptupdates · Nov 29, 04:48
+
+**「Context on AI and Mathematics」** Terence Tao, a prominent mathematician and Fields Medal winner, has been vocal about the implications of AI in mathematical research. His recent comments highlight concerns regarding the transparency of AI labs and the potential for coincidences in problem-solving, particularly as AI models increasingly assist mathematicians in their work.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://www.nature.com/articles/d41586-026-03389-1">Can maths survive AI? Fields medallist Terence Tao calls for ...</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#AI`, `#Mathematics`, `#Transparency`, `#Research`, `#Ethics`
 
 ---
 
 <a id="item-tech-news-15"></a>
-### [Michael Nielsen Takes Neural Network Textbook Offline Over AI Concerns](https://neuralnetworksanddeeplearning.com/) ⭐️ 7.0/10
+### [Anthropic&\#x27;s Strategic Decision to Withhold Chatbot Before ChatGPT Release](https://fortune.com/2026/11/28/anthropic-ipo-culture-clash-ai-safety-effective-altruism/) ⭐️ 7.0/10
 
-Michael Nielsen has removed his free online textbook, &\#x27;Neural Networks and Deep Learning,&\#x27; citing concerns about the rapid advancement of AI and its potential dangers. He expressed that the development of AI has outpaced his expectations, leading him to no longer wish to contribute to training future AI developers. The textbook, which was available since 2015, now displays a note explaining this decision.
+Anthropic developed a functional chatbot in the summer of 2022, months before ChatGPT, but chose not to release it to avoid triggering an AI arms race. This decision reflects the company&\#x27;s focus on safety and ethical considerations in AI development, contrasting with the competitive dynamics that emerged later, particularly after the success of Claude 3 in March 2024 and Claude Code in 2025.
 
-telegram · gptupdates · Nov 28, 21:19
+telegram · gptupdates · Nov 29, 10:03
 
-**「Background Context」** Nielsen&\#x27;s textbook was initially published between 2011 and 2015 and was intended to educate readers about neural networks. His decision to take it offline reflects a shift in perspective regarding the implications of AI technology, particularly in light of recent advancements and ethical concerns.
+**「Anthropic&\#x27;s Strategic Decisions in AI Development」** In the summer of 2022, Anthropic had developed a functional chatbot but opted not to release it to avoid contributing to an AI arms race. This decision reflects the company&\#x27;s focus on safety and responsible AI development, contrasting with the competitive dynamics that have emerged in the AI landscape since then.
 
-**「Impact on AI Education」** The removal of Nielsen&\#x27;s textbook may hinder access to foundational knowledge in neural networks for aspiring AI developers, potentially affecting the quality and ethical considerations of future AI projects.
+**「Implications for AI Safety」** Anthropic&\#x27;s choice to delay the release of its chatbot highlights the ongoing tension between competitive pressures and the commitment to AI safety, raising concerns among researchers about the potential risks posed by AI advancements.
 
-**Tags**: `#AI Ethics`, `#Neural Networks`, `#Open Source`, `#Technology Impact`
-
----
-
-<a id="item-tech-news-16"></a>
-### [Grok&\#x27;s Coding Agent and SpaceXAI Tools Now Free on GitHub](https://github.com/xai-org/grok-build) ⭐️ 7.0/10
-
-Grok&\#x27;s coding agent, along with five additional official SpaceXAI tools, is now available for free on GitHub. These tools include a plugin marketplace, a Claude Code plugin for code reviews, a cookbook with runnable apps, and kits for Python and TypeScript development. This release aims to provide significant resources for developers working with AI tools in software engineering.
-
-telegram · gptupdates · Nov 29, 00:04
-
-**「Background on Grok and SpaceXAI Tools」** Grok is a series of generative AI large language models developed by SpaceX Super Intelligence, launched in November 2023. The recent release of Grok&\#x27;s coding agent and additional tools marks a significant expansion of resources available for developers, enhancing the capabilities of AI in software engineering.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://en.wikipedia.org/wiki/Grok_%28chatbot%29">Grok (chatbot) - Wikipedia</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#AI tools`, `#software engineering`, `#open source`, `#GitHub`, `#SpaceXAI`
+**Tags**: `#AI`, `#Anthropic`, `#Chatbot`, `#Safety`, `#Competition`
 
 ---
