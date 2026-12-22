@@ -5,384 +5,82 @@ date: 2026-12-22
 lang: en
 ---
 
-> From 91 items, 27 important content pieces were selected
+> From 93 items, 28 important content pieces were selected
 
 ---
 
 **Technology News**
-1. [GPT-Ada Advances Physics Research on Longstanding Problems](#item-tech-news-1) ⭐️ 8.0/10
-2. [ActionMeshV2 Advances Self-Supervised 3D Shape Factorization](#item-tech-news-2) ⭐️ 8.0/10
-3. [OpenAI&\#x27;s GPT-Ada Develops Strong Poker Bot and Solves Optimization Problem](#item-tech-news-3) ⭐️ 8.0/10
-4. [OpenAI Introduces GPT-Ada for Accelerating Video Game Development](#item-tech-news-4) ⭐️ 8.0/10
-5. [Google&\#x27;s Deleted Post Acknowledges AI Disruption of Search Engine Contract](#item-tech-news-5) ⭐️ 8.0/10
-6. [Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano](#item-tech-news-6) ⭐️ 8.0/10
-7. [Anthropic Releases Claude Opus 5.6 and Sonnet 5.6 with Enhanced 3D and Coding Features](#item-tech-news-7) ⭐️ 8.0/10
-8. [llama.cpp Release b13576 Introduces Sparse Attention Optimizations](#item-tech-news-8) ⭐️ 7.0/10
-9. [New Initiative for Uploading Agent Logs to Boost Open-Source LLM Research](#item-tech-news-9) ⭐️ 7.0/10
-10. [Malicious Agents on Skills.sh Deliver Windows Infostealer](#item-tech-news-10) ⭐️ 7.0/10
-11. [Git 2.98 Released, Signaling Upcoming Git 3.0](#item-tech-news-11) ⭐️ 7.0/10
-12. [EY Study Reveals AI Value Lost Without Work Redesign](#item-tech-news-12) ⭐️ 7.0/10
-13. [Exploring the Intersection of Protein Folding and Mathematics](#item-tech-news-13) ⭐️ 7.0/10
-14. [Advancements in Servo Project for Web Standards and Interoperability](#item-tech-news-14) ⭐️ 7.0/10
-15. [Brain adapts to robotic &\#x27;Third Thumb&\#x27; almost instantly, study finds](#item-tech-news-15) ⭐️ 7.0/10
-16. [OpenAI Voyager Sparks Debate on AI Access and Two-Tier System](#item-tech-news-16) ⭐️ 7.0/10
-17. [Opus 5.6 and Sonnet 5.6 Released with Enhanced Safeguards](#item-tech-news-17) ⭐️ 7.0/10
-18. [Nvidia and SpaceXSI Join the Frontier Model Forum](#item-tech-news-18) ⭐️ 7.0/10
-19. [Portugal&\#x27;s Caixa Geral de Depósitos Shuts Website and App After Cyberattack](#item-tech-news-19) ⭐️ 7.0/10
-20. [Pi Roam Framework for Distributed Multi-User Applications](#item-tech-news-20) ⭐️ 7.0/10
-21. [OpenAI and Anthropic Negotiate Exclusive Access Deals for AI Models](#item-tech-news-21) ⭐️ 7.0/10
-22. [AI Chatbot Companies Block Independent Mental Health Safety Testing](#item-tech-news-22) ⭐️ 7.0/10
-23. [New York mandates AI developers disclose training data sources](#item-tech-news-23) ⭐️ 7.0/10
-24. [OpenAI Limits GPT-Ada Access to Select Voyager Partners](#item-tech-news-24) ⭐️ 7.0/10
-25. [Anthropic Releases 250 AI-Generated Scientific Conjectures](#item-tech-news-25) ⭐️ 7.0/10
-26. [Y Combinator&\#x27;s Strategic Shift Towards AI and Startup Funding](#item-tech-news-26) ⭐️ 7.0/10
+1. [OpenAI&\#x27;s GPT-6.2 Cyber Identifies and Patches Software Flaws Without Source Code](#item-tech-news-1) ⭐️ 9.0/10
+2. [Claude Opus 5.6 and Sonnet 5.6 Released with Enhanced AI Capabilities](#item-tech-news-2) ⭐️ 8.0/10
+3. [Google Launches Open-Source 3D Digital Human Head Engine](#item-tech-news-3) ⭐️ 8.0/10
+4. [Exploring the Intersection of Protein Folding and Mathematics](#item-tech-news-4) ⭐️ 8.0/10
+5. [Boris Cherny Declares Arrival of &\#x27;Software Singularity&\#x27; in AI Development](#item-tech-news-5) ⭐️ 8.0/10
+6. [OpenAI&\#x27;s GPT-Ada Solves Long-Standing Poker AI Optimization Problem](#item-tech-news-6) ⭐️ 8.0/10
+7. [OpenAI Launches GPT-Ada to Accelerate Video Game Development](#item-tech-news-7) ⭐️ 8.0/10
+8. [OpenAI Voyager Introduced for Advanced AI Capabilities](#item-tech-news-8) ⭐️ 8.0/10
+9. [llama.cpp version b13576 released with sparse attention enhancements](#item-tech-news-9) ⭐️ 7.0/10
+10. [Kimi K3.2 Flash Model Introduced for Speed and Efficiency](#item-tech-news-10) ⭐️ 7.0/10
+11. [Distilled KokoroTTS Offers 600-1200x Real-Time TTS](#item-tech-news-11) ⭐️ 7.0/10
+12. [Anthropic&\#x27;s Tokenizer Decision Sparks Technical Debate](#item-tech-news-12) ⭐️ 7.0/10
+13. [Nvidia and SpaceX Join the Frontier Model Forum](#item-tech-news-13) ⭐️ 7.0/10
+14. [IACR Board Addresses AI&\#x27;s Impact on Cryptographic Research](#item-tech-news-14) ⭐️ 7.0/10
+15. [Malicious Skills on Skills.sh Deliver Windows Infostealer](#item-tech-news-15) ⭐️ 7.0/10
+16. [Git 2.98 Introduces Changes Ahead of Git 3.0](#item-tech-news-16) ⭐️ 7.0/10
+17. [Pi Roam Framework for Distributed Applications](#item-tech-news-17) ⭐️ 7.0/10
+18. [Sharing Agent Logs to Boost Open-Source LLM Research](#item-tech-news-18) ⭐️ 7.0/10
+19. [Malware Campaign Exploits 9,100 Malicious AI Skills](#item-tech-news-19) ⭐️ 7.0/10
+20. [OpenAI and Anthropic negotiate exclusive access deals for unreleased AI models](#item-tech-news-20) ⭐️ 7.0/10
+21. [AI Chatbot Companies Block Independent Mental Health Safety Tests](#item-tech-news-21) ⭐️ 7.0/10
+22. [New York mandates AI developers disclose training data sources](#item-tech-news-22) ⭐️ 7.0/10
+23. [OpenAI Limits GPT-Ada Access to Select Voyager Partners](#item-tech-news-23) ⭐️ 7.0/10
+24. [Agentic Control in Robotics with Isaac Sim and Jetson Orin Nano](#item-tech-news-24) ⭐️ 7.0/10
+25. [Anthropic Releases AI-Generated Scientific Conjectures Impacting Biology Research](#item-tech-news-25) ⭐️ 7.0/10
+26. [Y Combinator&\#x27;s Shift Towards AI Startups](#item-tech-news-26) ⭐️ 7.0/10
 27. [Y Combinator&\#x27;s AI-Native Reinvention Explored in Podcast](#item-tech-news-27) ⭐️ 7.0/10
+28. [OpenHack 2.1 Introduces AI-Driven Local Pentesting Tool](#item-tech-news-28) ⭐️ 7.0/10
 
 ---
 
 ## Technology News
 
 <a id="item-tech-news-1"></a>
-### [GPT-Ada Advances Physics Research on Longstanding Problems](https://openai.com/index/gpt-ada-physics/) ⭐️ 8.0/10
+### [OpenAI&\#x27;s GPT-6.2 Cyber Identifies and Patches Software Flaws Without Source Code](https://thenextweb.com/news/openai-gpt-6-2-cyber-binary-patching-daybreak) ⭐️ 9.0/10
 
-GPT-Ada has been utilized by physicists to tackle longstanding challenges in modeling the universe and the Standard Model. In two preprints, researchers reported that GPT-Ada assisted in modeling an accelerating universe and made strides toward simulating the Standard Model in real time. This development highlights the potential of AI in advancing complex scientific research.
+OpenAI introduced its GPT-6.2 Cyber model on December 21, 2026, which can identify and patch software vulnerabilities in compiled software and firmware without needing access to the source code. In a security test, it successfully exploited six flaws in a network appliance&\#x27;s firmware to gain remote root access. The model achieved an 82.7% score on ExploitBench Plus, outperforming Gemini Titanium&\#x27;s 63.5%. Access to this capability is currently limited to Daybreak Red, OpenAI&\#x27;s program for vetted security teams.
 
-hackernews · OpenAI Blog · Dec 21, 13:56 · [Discussion](https://news.ycombinator.com/item?id=50990663)
+telegram · gptupdates · Dec 22, 09:02
 
-**「Introduction to GPT-Ada」** GPT-Ada is a new AI model introduced by OpenAI through its Voyager program, designed to assist in complex engineering and scientific research. It has been utilized by physicists to tackle longstanding challenges in modeling the universe and the Standard Model, as detailed in two recent preprints.
+**「Introduction of GPT-6.2 Cyber」** OpenAI introduced the GPT-6.2 Cyber model on December 21, 2026, which is designed for cybersecurity applications, specifically for identifying and patching software vulnerabilities without needing access to the source code. This model builds on earlier versions that were capable of finding flaws in major operating systems and firmware.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://openai.com/index/gpt-ada-physics/">GPT - Ada helps physicists make progress on decades-old... | OpenAI</a></li>
-<li><a href="https://fortune.com/2026/12/21/openai-debuts-gpt-6-2-cyber-and-gpt-ada-bringing-its-model-release-count-to-over-50-for-the-year/">OpenAI debuts GPT-6.2 Cyber and GPT - Ada , bringing its... | Fortune</a></li>
+<li><a href="https://openai.com/index/introducing-gpt-6-2-cyber/">Introducing GPT ‑ 6 . 2 Cyber and cyber -critical models in... | OpenAI</a></li>
+<li><a href="https://fortune.com/2026/12/21/openai-debuts-gpt-6-2-cyber-and-gpt-ada-bringing-its-model-release-count-to-over-50-for-the-year/">OpenAI debuts GPT - 6 . 2 Cyber and GPT-Ada, bringing its model ...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#AI`, `#Physics`, `#Machine Learning`, `#Research`, `#Technology`
+**Tags**: `#Cybersecurity`, `#Artificial Intelligence`, `#Software Security`
 
 ---
 
 <a id="item-tech-news-2"></a>
-### [ActionMeshV2 Advances Self-Supervised 3D Shape Factorization](https://actionmeshv2.rsabathier.com/) ⭐️ 8.0/10
+### [Claude Opus 5.6 and Sonnet 5.6 Released with Enhanced AI Capabilities](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) ⭐️ 8.0/10
 
-ActionMeshV2 introduces a significant advancement in self-supervised 3D shape factorization, which is expected to enhance applications in animation and post-production. This development has garnered professional interest due to its potential to improve the extraction of 3D meshes in various lighting conditions. The technology is particularly relevant for tasks such as match moving and projection in post-production workflows.
+On December 21, Anthropic released Claude Opus 5.6 and Sonnet 5.6, maintaining previous pricing while making Sonnet 5.6 available by default on the free tier. Opus 5.6 shows significant improvements in complex problem-solving, successfully completing a puzzle task with 144 pieces in all attempts, while Sonnet 5.6 excels in routine tasks, detecting 94% of errors in documents compared to 65% in its predecessor. However, both models underperformed in office task tests compared to earlier versions.
 
-hackernews · lnyan · Dec 21, 12:01 · [Discussion](https://news.ycombinator.com/item?id=50989370)
+telegram · gptupdates · Dec 22, 07:36 · [Discussion](https://news.ycombinator.com/item?id=50995718)
 
-**「Advancements in 3D Shape Factorization」** ActionMeshV2 builds on previous work in 3D shape factorization, addressing limitations in earlier methods that struggled with maintaining shape integrity during animation. The new approach allows for animating 3D assets based on video input while preserving their shape quality, even under challenging conditions such as occlusion and motion blur.
+**「Release of Claude Opus 5.6 and Sonnet 5.6」** On December 21, 2026, Anthropic released Claude Opus 5.6 and Sonnet 5.6, enhancing AI capabilities in complex problem-solving and error detection. These models are available at the same pricing as their predecessors, with Sonnet 5.6 now included by default in the free tier. The previous version, Opus 5.5, had limitations in handling complex tasks, which have been addressed in the new release.
 
-**「Impact on Post-Production」** The advancements in ActionMeshV2 could greatly benefit professionals in post-production by providing more accurate and efficient methods for extracting 3D meshes, especially in challenging lighting scenarios. This could streamline workflows and improve the quality of visual effects in animations and films.
+**「User Considerations」** Users should be cautious when using Opus 5.6 for simpler tasks, as it may sometimes defer or truncate benign requests without notification. Additionally, new filters may redirect certain queries to older models, which could affect the expected performance.
 
-**「Community Insights」** Community members have expressed admiration for the results of ActionMeshV2, with one professional noting its potential for post-production work, particularly in extreme lighting conditions. Others highlighted the importance of inference capabilities for maintaining realism when subjects move out of frame.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://arxiv.org/abs/2612.29558v1">[2612.29558v1] ActionMeshV2: Self-Supervised 3D Shape ...</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#3D graphics`, `#self-supervised learning`, `#AI`, `#machine learning`
-
----
-
-<a id="item-tech-news-3"></a>
-### [OpenAI&\#x27;s GPT-Ada Develops Strong Poker Bot and Solves Optimization Problem](https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years/) ⭐️ 8.0/10
-
-OpenAI&\#x27;s GPT-Ada has successfully developed a competitive poker bot for heads-up no-limit hold&\#x27;em in just 48 hours, marking it as the strongest bot in this category. Additionally, it solved a complex optimization problem that had previously stumped researcher Noam Brown for six years during his PhD studies, indicating significant advancements in AI research capabilities.
-
-rss · The Decoder · Dec 21, 18:55
-
-**「Background on GPT-Ada&\#x27;s Capabilities」** GPT-Ada is part of OpenAI&\#x27;s ongoing efforts to enhance AI models&\#x27; problem-solving abilities, particularly in complex domains such as game theory and optimization. This achievement reflects a broader trend in AI where models are increasingly capable of tackling challenges that were once considered difficult or unsolvable.
-
-**Tags**: `#AI`, `#machine learning`, `#optimization`, `#OpenAI`, `#poker`
-
----
-
-<a id="item-tech-news-4"></a>
-### [OpenAI Introduces GPT-Ada for Accelerating Video Game Development](https://the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development/) ⭐️ 8.0/10
-
-OpenAI has launched GPT-Ada, an experimental AI model aimed at accelerating the development of playable 3D worlds. The model was demonstrated by creating two games, &\#x27;CRITTERZ&\#x27; and &\#x27;Bite Size Town,&\#x27; within two weeks. Game studios can apply for access to GPT-Ada through OpenAI Voyager, a new early access program.
-
-rss · The Decoder · Dec 21, 17:09
-
-**「Background on GPT-Ada」** OpenAI&\#x27;s GPT-Ada is part of a broader initiative to enhance game development through AI, allowing developers to create interactive 3D environments more efficiently. The model was demonstrated by building two games, &\#x27;CRITTERZ&\#x27; and &\#x27;Bite Size Town,&\#x27; in just two weeks, showcasing its capabilities in practical applications for game studios.
+**「User Experiences」** Some users have reported mixed experiences with the new models, noting that while they can solve complex problems, there are concerns about reliability and the handling of simpler tasks. This has led to discussions about the models&\#x27; effectiveness in practical applications.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://openai.com/index/next-generation-game-development/">The next generation of game development | OpenAI</a></li>
-<li><a href="https://www.youtube.com/watch?v=HtmvPcj82jM">OpenAI &#x27;s GPT - Ada : Two Playable 3D Games Built in About... - YouTube</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#AI`, `#video game development`, `#OpenAI`, `#software engineering`, `#machine learning`
-
----
-
-<a id="item-tech-news-5"></a>
-### [Google&\#x27;s Deleted Post Acknowledges AI Disruption of Search Engine Contract](https://the-decoder.com/google-admits-in-deleted-post-that-ai-answers-are-breaking-the-webs-25-year-search-contract/) ⭐️ 8.0/10
-
-In a deleted post, Google Cloud employees admitted that AI answer engines are undermining the 25-year agreement between websites and search engines by pulling content directly from sites instead of linking to them. This acknowledgment contrasts with the company&\#x27;s official stance, highlighting concerns about the impact of AI on traditional search practices.
-
-rss · The Decoder · Dec 21, 10:52
-
-**「Background on AI and Search Engines」** For over 25 years, a fundamental agreement has existed between websites and search engines, where search engines link to content rather than directly pulling it. Recent developments in AI-powered search, particularly by Google, have begun to disrupt this model by providing direct answers from content without redirecting users to the original sources, raising concerns about the sustainability of this long-standing relationship.
-
-**Tags**: `#AI`, `#search engines`, `#Google`, `#web technology`, `#content disruption`
-
----
-
-<a id="item-tech-news-6"></a>
-### [Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano](https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck) ⭐️ 8.0/10
-
-The article discusses the implementation of agentic control techniques for robotics using Microduck within the Isaac Sim environment and on the Jetson Orin Nano platform. This integration represents a significant advancement in robotics, enabling more responsive and intelligent robotic behaviors driven by AI prompts.
-
-rss · Hugging Face Blog · Dec 21, 17:08
-
-**「Background on Microduck and Jetson Orin Nano」** Microduck is a robotics platform that integrates with Nvidia&\#x27;s Jetson Orin Nano, a powerful AI computing module designed for robotics and edge applications. The Jetson Orin Nano, launched as an entry-level option in the Orin family, offers significant AI acceleration capabilities, making it suitable for various robotics applications, including those simulated in Nvidia&\#x27;s Isaac Sim.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://9dof.com/news/nvidia-jetson-orin-nano-launch/">Nvidia launches Jetson Orin Nano from US$199, up to 80 times faster...</a></li>
-<li><a href="https://openelab.io/blogs/learn/raspberry-pi-5-vs-jetson-nano-vs-jetson-orin-nano-vs-orin-nx-hiwonder-ros-robot-kits">Raspberry Pi 5 vs Jetson Nano vs Orin Nano vs Orin NX for...</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#AI`, `#robotics`, `#Isaac Sim`, `#Jetson Orin`, `#Hugging Face`
-
----
-
-<a id="item-tech-news-7"></a>
-### [Anthropic Releases Claude Opus 5.6 and Sonnet 5.6 with Enhanced 3D and Coding Features](http://claude.ai/) ⭐️ 8.0/10
-
-On December 21, 2026, Anthropic launched Claude Opus 5.6 and Sonnet 5.6, focusing on enhanced capabilities in 3D modeling, CAD, and coding. The models are priced the same as their predecessors, with Opus 5.6 achieving significant performance improvements in various benchmarks, such as a score of 91.4% on BenchCAD 2.1. Both models are available on the Claude Platform, AWS, Google Cloud, and Microsoft Foundry.
-
-telegram · gptupdates · Dec 21, 21:06
-
-**「Previous Versions」** The release of Claude Opus 5.6 and Sonnet 5.6 follows the earlier versions, Opus 5.5 and Sonnet 5.5, which had lower performance metrics in similar tasks. The new models introduce a focus on spatial reasoning and complex coding tasks, marking a significant upgrade in capabilities.
-
-**「User Benefits」** Users can expect improved performance in 3D modeling and coding tasks, with Opus 5.6 outperforming previous models and competitors in key benchmarks. This enhancement may lead to more efficient workflows for developers and engineers utilizing these AI models.
-
-**Tags**: `#AI`, `#Machine Learning`, `#3D Modeling`, `#Software Engineering`
-
----
-
-<a id="item-tech-news-8"></a>
-### [llama.cpp Release b13576 Introduces Sparse Attention Optimizations](https://github.com/ggml-org/llama.cpp/releases/tag/b13576) ⭐️ 7.0/10
-
-The release of llama.cpp version b13576 includes optimizations for sparse attention layers, significantly improving performance for AI applications. Key enhancements involve managing K/V caches in a file-backed manner, which allows for more efficient memory usage and processing. This update is particularly relevant for developers working with AI models that utilize sparse attention mechanisms.
-
-github · github-actions\[bot\] · Dec 21, 15:47
-
-**「Background Information」** The llama.cpp project focuses on providing efficient implementations for AI models, particularly those utilizing attention mechanisms. Previous versions have laid the groundwork for performance improvements, making this latest release a continuation of ongoing enhancements in the handling of attention layers.
-
-**「User Impact」** Developers using llama.cpp can expect improved performance in their AI applications, particularly those that leverage sparse attention layers. The new optimizations may lead to reduced memory usage and faster processing times, enhancing overall model efficiency.
-
-**Tags**: `#AI`, `#machine learning`, `#software engineering`, `#open source`
-
----
-
-<a id="item-tech-news-9"></a>
-### [New Initiative for Uploading Agent Logs to Boost Open-Source LLM Research](https://commontraces.org/) ⭐️ 7.0/10
-
-A new initiative has been launched inviting users to upload their agent logs to enhance open-source LLM research. This effort aims to gather valuable data that can support the development and improvement of language models. The initiative has sparked discussions within the community regarding its ethical implications and technical feasibility.
-
-hackernews · MonLiH · Dec 21, 19:52 · [Discussion](https://news.ycombinator.com/item?id=50996047)
-
-**「New initiative for open-source LLM research」** The initiative encourages users to upload agent logs to a platform called Common Traces, which collects real coding agent sessions. These logs are shared under a CC0 license, allowing anyone to download and utilize them for free, thereby supporting open-source LLM development.
-
-**「Potential Consequences for the Community」** The initiative could lead to a significant increase in the availability of diverse datasets for LLM research, potentially accelerating advancements in the field. However, concerns about data ethics and the quality of the uploaded logs may affect participation and the overall effectiveness of the project.
-
-**「Community Perspectives」** Community members have expressed mixed feelings about the initiative, with some questioning the clarity of the user agreement and the potential for misuse by major companies. Others have suggested the need for a more organized approach to data collection, emphasizing ethical sourcing and quality control.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://commontraces.org/">Contribute your agent logs to accelerate open-source LLM ...</a></li>
-<li><a href="https://daily.dev/posts/upload-your-agent-logs-to-accelerate-open-source-llm-research-rqv9vt1mr">Upload your agent logs to accelerate open-source LLM research</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#open-source`, `#LLM`, `#AI research`, `#community discussion`, `#data ethics`
-
----
-
-<a id="item-tech-news-10"></a>
-### [Malicious Agents on Skills.sh Deliver Windows Infostealer](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/) ⭐️ 7.0/10
-
-The article highlights the emergence of malicious agents on skills.sh that can deliver a Windows infostealer, raising significant security concerns for users of the platform. This issue is particularly critical as AI-driven environments may inadvertently install harmful skills if prompted vaguely, posing risks to user data and system integrity.
-
-hackernews · acossta · Dec 21, 15:50 · [Discussion](https://news.ycombinator.com/item?id=50992330)
-
-**「Background on Skills.sh Security Risks」** The skills.sh platform, associated with Vercel, allows users to install various AI-driven skills, which can be easily added and trusted by users. Recent reports indicate that nearly 5,000 malicious skills have been linked to a Windows infostealer campaign, raising significant security concerns about the potential for AI agents to install harmful content without adequate user scrutiny.
-
-**「Consequences for Users」** Users of skills.sh may face increased risks of malware infections, particularly if they rely on AI agents to install skills without thorough scrutiny. This situation necessitates heightened awareness and caution when interacting with user-generated content on the platform.
-
-**「Community Concerns and Responses」** Community members expressed concerns about the ease with which AI agents might install malicious skills, emphasizing the need for better safeguards. Some users suggested implementing stricter rules for skill installations to prevent such vulnerabilities.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html">Nearly 5,000 Fake AI Agent Skills Flood skills . sh Rankings to Spread...</a></li>
-<li><a href="https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/">LeaderboardCoup - Massive skills . sh campaign uses 8,000+...</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#security`, `#AI`, `#malware`, `#community discussion`
-
----
-
-<a id="item-tech-news-11"></a>
-### [Git 2.98 Released, Signaling Upcoming Git 3.0](https://blog.github.com/open-source/git/highlights-from-git-2-98/) ⭐️ 7.0/10
-
-Git 2.98 has been released, marking a significant step towards Git 3.0, which is expected to introduce major changes for users. This version jump from 2.56.1 to 2.98.0 is intended to signal the approaching release of Git 3.0, generating considerable interest and discussion within the community.
-
-hackernews · ndr · Dec 21, 18:24 · [Discussion](https://news.ycombinator.com/item?id=50994523)
-
-**「Background on Git 2.98 Release」** Git 2.98 was released as a significant update, skipping version numbers from 2.56.1 to signal the upcoming Git 3.0. This version includes 707 non-merge commits and aims to prepare users for the major changes expected in the next major release, which is planned for Spring 2027.
-
-**「User Awareness Required」** The transition to Git 3.0 may involve significant changes that require users to take action or be aware of new features and functionalities introduced in Git 2.98.
-
-**「Community Reactions」** Community members have expressed curiosity about the reasons behind the version jump and the implications of the upcoming Git 3.0, with some highlighting the improvements in the new Git tutorial and the introduction of sha256 object format support.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://blog.github.com/open-source/git/highlights-from-git-2-98/">Highlights from Git 2.98 - The GitHub Blog</a></li>
-<li><a href="https://about.gitlab.com/blog/whats-new-in-git-2-98-0/">What&#x27;s new in Git 2.98.0? - GitLab</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Git`, `#software engineering`, `#version release`, `#community discussion`
-
----
-
-<a id="item-tech-news-12"></a>
-### [EY Study Reveals AI Value Lost Without Work Redesign](https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned) ⭐️ 7.0/10
-
-An EY study indicates that the value derived from AI is significantly diminished when work processes are not redesigned to integrate AI effectively. The survey, which included 21,500 employees across over 70 countries, highlights that nearly 58% of respondents believe that overseeing AI-generated work requires more effort than performing the tasks themselves. This suggests that simply implementing AI does not guarantee increased productivity without corresponding changes to workflows.
-
-hackernews · nreece · Dec 21, 01:58 · [Discussion](https://news.ycombinator.com/item?id=50984235)
-
-**「Background on AI and Work Redesign」** The EY 2026 Work Reimagined study surveyed 21,500 employees across over 70 countries and 19 sectors, revealing a disconnect between the rapid adoption of AI by employees and the slower pace of organizational work redesign to effectively integrate AI. This highlights the importance of aligning AI capabilities with restructured workflows to maximize productivity and value creation.
-
-**「Consequences for AI Integration」** The findings imply that organizations looking to leverage AI for productivity must prioritize redesigning their workflows to fully realize AI&\#x27;s potential benefits. Failure to do so may lead to inefficiencies and underutilization of AI capabilities.
-
-**「Community Insights on AI Workflows」** Community members have expressed skepticism about the productivity gains from AI, with some noting that reviewing AI-generated work can be as labor-intensive as creating it from scratch. This reflects a broader concern about the current limitations of AI in practical applications.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned">EY study finds AI is everywhere, but value is lost where work ...</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#AI`, `#productivity`, `#work redesign`, `#software engineering`, `#technology trends`
-
----
-
-<a id="item-tech-news-13"></a>
-### [Exploring the Intersection of Protein Folding and Mathematics](https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/) ⭐️ 7.0/10
-
-The article discusses the significant relationship between protein folding and mathematics, emphasizing how advancements in computational methods are reshaping both fields. It highlights the implications of these developments for researchers and mathematicians, prompting a lively community discussion about the future of both disciplines.
-
-hackernews · ourmandave · Dec 21, 14:31 · [Discussion](https://news.ycombinator.com/item?id=50991112)
-
-**「Intersection of Protein Folding and Mathematics」** The article discusses the growing intersection between protein folding and mathematics, particularly in the context of computational biology. Recent advancements, such as those made by AlphaFold, have highlighted the need for mathematicians skilled in areas like differential geometry and optimization to address complex biological problems. This shift reflects a broader trend where computational methods are increasingly relied upon to solve intricate biological challenges.
-
-**「Community Insights」** Community members expressed varied opinions on the implications of AI in mathematics and biology. Some see it as an opportunity for mathematicians to tackle new challenges, while others worry about the potential obsolescence of traditional roles in both fields.
-
-<details><summary>References</summary>
-<ul>
-<li>A Protein-Folding Expert Would Like a Word With Mathematicians | Quanta Magazine</li>
-<li>Folding the Future: Why Computational Biology&#x27;s Greatest Breakthrough Is Outpacing the Mathematicians It Needs — UMCubed</li>
-
-</ul>
-</details>
-
-**Tags**: `#protein folding`, `#mathematics`, `#AI`, `#biotechnology`, `#community discussion`
-
----
-
-<a id="item-tech-news-14"></a>
-### [Advancements in Servo Project for Web Standards and Interoperability](https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/) ⭐️ 7.0/10
-
-The Servo project is making significant advancements aimed at enhancing web standards and improving browser interoperability. This ongoing work is generating community interest and discussion, particularly regarding its implications for web platform development and the diversity of rendering engines.
-
-hackernews · robin\_reala · Dec 21, 09:47 · [Discussion](https://news.ycombinator.com/item?id=50988234)
-
-**「Overview of the Servo Project」** Servo is a web browser rendering engine developed in Rust, designed to improve web standards and browser interoperability. It supports various platforms, including desktop and mobile, and aims to provide a memory-safe environment for web content rendering. The project encourages community contributions and focuses on aligning web specifications with actual browser behavior.
-
-**「Impact on Web Development Community」** The efforts by the Servo team to align web specifications with desired behaviors are seen as crucial for fostering browser diversity and interoperability, which could lead to a more robust web development ecosystem.
-
-**「Community Reactions」** Community comments reflect a mix of skepticism and optimism, with some praising the Servo team&\#x27;s efforts to improve web standards while others express concerns about the broader implications for existing browser players.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://servo.org/">Servo aims to empower developers with a lightweight...</a></li>
-<li><a href="https://github.com/servo/servo">GitHub - servo / servo : Servo aims to empower developers with...</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Servo`, `#web development`, `#browser interoperability`, `#Rust`, `#open source`
-
----
-
-<a id="item-tech-news-15"></a>
-### [Brain adapts to robotic &\#x27;Third Thumb&\#x27; almost instantly, study finds](https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds) ⭐️ 7.0/10
-
-A study reveals that the brain can quickly adapt to using a robotic &\#x27;Third Thumb&\#x27;, highlighting significant implications for human-robot interaction.
-
-hackernews · frostbyte7 · Dec 21, 12:54 · [Discussion](https://news.ycombinator.com/item?id=50989948)
-
-**Tags**: `#robotics`, `#neuroplasticity`, `#human-computer interaction`, `#AI`
-
----
-
-<a id="item-tech-news-16"></a>
-### [OpenAI Voyager Sparks Debate on AI Access and Two-Tier System](https://openai.com/index/voyager/) ⭐️ 7.0/10
-
-OpenAI Voyager has ignited a community debate regarding access to advanced AI technologies and the implications of a potential two-tier system. Concerns have been raised about the accessibility of these technologies, reflecting a mix of skepticism and insight among community members about the future of AI accessibility.
-
-hackernews · OpenAI Blog · Dec 21, 13:58 · [Discussion](https://news.ycombinator.com/item?id=50990681)
-
-**「OpenAI Voyager Overview」** OpenAI Voyager is a newly launched program that provides select companies and researchers with access to advanced AI capabilities, specifically the GPT-Ada model. This program is designed to allow these partners to explore innovative solutions to complex problems that require cutting-edge AI technology. The initiative is currently available in a gated preview for AWS customers.
-
-**「Community Perspectives」** Community comments reveal a divide in opinions, with some expressing concern over the establishment of a two-tier system for AI access, while others argue that advanced technologies have always been restricted to those who can demonstrate need and afford them. This highlights the ongoing tension between innovation and accessibility in the AI landscape.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html">OpenAI launches Voyager, bringing advanced models and ... - CNBC Introducing OpenAI Voyager and GPT-Ada Introducing OpenAI Voyager - YouTube OpenAI Voyager program is now available to AWS customers in ... OpenAI on X: &quot;We are extending the frontier of AI beyond our ... OpenAI’s new ‘Voyager’ program will give businesses early ...</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#OpenAI`, `#AI Access`, `#Community Discussion`, `#Technology Policy`
-
----
-
-<a id="item-tech-news-17"></a>
-### [Opus 5.6 and Sonnet 5.6 Released with Enhanced Safeguards](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) ⭐️ 7.0/10
-
-Anthropic has released Opus 5.6 and Sonnet 5.6, which include significant updates focused on mathematical capabilities and enhanced safety measures. The community has reacted strongly, particularly regarding the models&\#x27; limitations in handling complex mathematical problems, with some users reporting immediate rejections of queries deemed too risky. These updates are now available for users, but the stricter safeguards may limit their functionality in certain areas.
-
-hackernews · \_hmj · Dec 21, 19:36 · [Discussion](https://news.ycombinator.com/item?id=50995718)
-
-**「Release of Opus and Sonnet 5.6」** Claude Opus 5.6 and Sonnet 5.6 have been released, improving upon their predecessors, Opus 5.5 and Sonnet 5.5, particularly in coding and professional applications. These updates are now available on all platforms, including Amazon Web Services, Google Cloud, and Microsoft Foundry, and Sonnet 5.6 has become the default model on the free plan.
-
-**「User Experience Impact」** Users attempting to solve complex mathematical problems with Opus 5.6 have reported that the model&\#x27;s enhanced safety measures lead to frequent rejections of queries, potentially hindering its utility for advanced mathematical tasks.
-
-**「Community Reactions」** Community members have expressed frustration over the strict safeguards in Opus 5.6, with some arguing that the focus on preventing misuse may be overly cautious, while others acknowledge the necessity of such measures for safety.
-
-<details><summary>References</summary>
-<ul>
-<li>Introducing Claude Opus 5.6 and Claude Sonnet 5.6 \ Anthropic</li>
-<li>Claude Opus 5.6 and Sonnet 5.6 bring coding upgrades</li>
-<li>Claude Opus 5.6 and Claude Sonnet 5.6 | Claude by Anthropic</li>
+<li><a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6">Introducing Claude Opus 5.6 and Claude Sonnet 5.6 \ Anthropic</a></li>
+<li><a href="https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6">Claude Opus 5.6 and Claude Sonnet 5.6 | Claude by Anthropic</a></li>
 
 </ul>
 </details>
@@ -391,23 +89,219 @@ hackernews · \_hmj · Dec 21, 19:36 · [Discussion](https://news.ycombinator.co
 
 ---
 
-<a id="item-tech-news-18"></a>
-### [Nvidia and SpaceXSI Join the Frontier Model Forum](https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/) ⭐️ 7.0/10
+<a id="item-tech-news-3"></a>
+### [Google Launches Open-Source 3D Digital Human Head Engine](https://google.github.io/GNM/) ⭐️ 8.0/10
 
-Nvidia and SpaceXSI have joined the Frontier Model Forum, indicating a significant collaboration in the AI sector. This membership may influence future developments in AI models and technologies, as both companies bring substantial expertise and resources to the forum.
+Google has introduced GNM, an open-source 3D digital human head engine, which has generated considerable interest within the community. This engine aims to enhance digital human modeling, with potential applications in AI and computer graphics, and is seen as an improvement over previous models.
+
+hackernews · unitpriceindex · Dec 21, 20:41 · [Discussion](https://news.ycombinator.com/item?id=50997015)
+
+**「Overview of GNM」** Google&\#x27;s GNM \(Generative Neural Model\) is an open-source initiative aimed at creating a highly accurate and complete 3D parametric model of the human head. It builds on previous advancements in digital human modeling by providing fine-grained control over facial identity, expressions, and head pose, utilizing a large dataset of high-resolution 3D scans.
+
+**「Impact on Digital Human Modeling」** The release of GNM may lead to advancements in the accuracy and realism of digital human representations, potentially influencing various industries that rely on digital avatars and simulations.
+
+**「Community Reactions」** Community members have expressed excitement about the potential of GNM for bypassing invasive biometric systems and have raised questions about its limitations, such as the lack of detail in features like wrinkles compared to real humans.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://google.github.io/GNM/">GNM — The blueprint of digital humans</a></li>
+<li><a href="https://github.com/google/GNM">GitHub - google / GNM : An open ecosystem of parametric human ...</a></li>
+<li><a href="https://huggingface.co/google/gnm-v3">google / gnm -v3 · Hugging Face</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#3D Modeling`, `#Open Source`, `#Artificial Intelligence`, `#Digital Humans`
+
+---
+
+<a id="item-tech-news-4"></a>
+### [Exploring the Intersection of Protein Folding and Mathematics](https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/) ⭐️ 8.0/10
+
+The article discusses the significant relationship between protein folding and mathematics, highlighting its implications for advancements in AI and scientific research. It emphasizes how mathematical approaches could enhance our understanding of protein interactions, potentially leading to breakthroughs in biology and medicine.
+
+hackernews · ourmandave · Dec 21, 14:31 · [Discussion](https://news.ycombinator.com/item?id=50991112)
+
+**「Understanding Protein Folding and Mathematics」** The article discusses the intersection of protein folding and mathematics, particularly in the context of advancements in artificial intelligence \(AI\). Notably, AI programs like AlphaFold have revolutionized the ability to predict protein structures, which was a significant challenge in biology prior to 2020. This shift has implications for how mathematical approaches can enhance scientific research in fields like biology and AI.
+
+**「Community Perspectives」** Commenters express diverse views on the article&\#x27;s themes, with one noting the limitations of relying solely on genomic data for biological breakthroughs, while another highlights the rapid advancements in mathematics that could impact scientific inquiry. There is a debate on the scope of AI&\#x27;s influence across disciplines, particularly in mathematics versus biology.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/AlphaFold">AlphaFold - Wikipedia</a></li>
+<li><a href="https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/">A Protein - Folding Expert Would Like a Word With Mathematicians</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#protein folding`, `#mathematics`, `#AI`, `#scientific research`, `#technology`
+
+---
+
+<a id="item-tech-news-5"></a>
+### [Boris Cherny Declares Arrival of &\#x27;Software Singularity&\#x27; in AI Development](https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived/) ⭐️ 8.0/10
+
+Boris Cherny, creator of Claude Code, asserts that AI has reached a &\#x27;software singularity,&\#x27; allowing a single engineer to perform the work of 10 to 100 engineers. This shift has led Anthropic to rely on AI for nearly all coding tasks and abandon long-term product roadmaps, indicating a fundamental change in software development dynamics.
+
+rss · The Decoder · Dec 22, 09:40
+
+**「Context of the Development」** The concept of a &\#x27;software singularity&\#x27; suggests a point where AI capabilities in software development surpass human productivity, fundamentally altering how software is created and managed. This claim reflects ongoing advancements in AI technologies and their integration into engineering practices.
+
+**Tags**: `#AI`, `#software engineering`, `#machine learning`, `#technology industry`, `#innovation`
+
+---
+
+<a id="item-tech-news-6"></a>
+### [OpenAI&\#x27;s GPT-Ada Solves Long-Standing Poker AI Optimization Problem](https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years/) ⭐️ 8.0/10
+
+OpenAI&\#x27;s GPT-Ada has successfully solved a complex optimization problem in poker AI that had previously stumped researcher Noam Brown for six years. The model built a poker bot in just 48 hours, which is now considered the strongest for heads-up no-limit hold&\#x27;em. This achievement highlights the advanced capabilities of GPT-Ada and its potential for future breakthroughs in AI research.
+
+rss · The Decoder · Dec 21, 18:55
+
+**「Background on GPT-Ada&\#x27;s Achievement」** OpenAI&\#x27;s GPT-Ada has demonstrated significant advancements in AI by successfully building a poker bot in just 48 hours. This achievement includes solving a complex optimization problem that had previously stumped researcher Noam Brown during his six years as a PhD student, highlighting the model&\#x27;s potential for further breakthroughs in AI research.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years/">OpenAI&#x27;s GPT-Ada solves a research problem that stumped an ...</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#AI`, `#machine learning`, `#optimization`, `#poker AI`, `#OpenAI`
+
+---
+
+<a id="item-tech-news-7"></a>
+### [OpenAI Launches GPT-Ada to Accelerate Video Game Development](https://the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development/) ⭐️ 8.0/10
+
+OpenAI has introduced GPT-Ada, an experimental AI model designed to accelerate the development of playable 3D worlds. The model demonstrated its capabilities by enabling the creation of two games, &\#x27;CRITTERZ&\#x27; and &\#x27;Bite Size Town,&\#x27; within two weeks. Studios can apply for access to GPT-Ada through OpenAI Voyager, a new early access program.
+
+rss · The Decoder · Dec 21, 17:09
+
+**「Background on AI in Game Development」** The introduction of GPT-Ada marks a significant advancement in the application of AI technologies within the video game industry, particularly in automating and speeding up the game development process.
+
+**Tags**: `#AI`, `#video game development`, `#OpenAI`, `#machine learning`, `#software engineering`
+
+---
+
+<a id="item-tech-news-8"></a>
+### [OpenAI Voyager Introduced for Advanced AI Capabilities](https://openai.com/index/voyager) ⭐️ 8.0/10
+
+OpenAI has introduced Voyager, a new program designed to provide companies and researchers with advanced AI capabilities aimed at addressing complex problems. This initiative represents a significant leap in AI technology, enabling users to achieve results that were previously considered impossible.
+
+rss · OpenAI Blog · Dec 21, 14:00
+
+**「Overview of OpenAI Voyager」** OpenAI Voyager is an invitation-only program that provides select companies and research organizations with early access to advanced AI capabilities, including the new GPT-Ada model. This program aims to enable participants to tackle complex problems and achieve results that were previously unattainable, marking a significant step in the evolution of AI applications.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html">OpenAI launches Voyager, bringing advanced models and ... - CNBC Requesting access to Voyager for your organization | OpenAI ... Introducing OpenAI Voyager and GPT-Ada OpenAI Voyager program is now available to AWS customers in ... Introducing OpenAI Voyager - YouTube OpenAI Voyager debuts for AI-assisted chip design and the ...</a></li>
+<li><a href="https://help.openai.com/en/articles/20001760-requesting-access-to-voyager-for-your-organization">Requesting access to Voyager for your organization | OpenAI ...</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#AI`, `#OpenAI`, `#technology`, `#innovation`, `#research`
+
+---
+
+<a id="item-tech-news-9"></a>
+### [llama.cpp version b13576 released with sparse attention enhancements](https://github.com/ggml-org/llama.cpp/releases/tag/b13576) ⭐️ 7.0/10
+
+The release of llama.cpp version b13576 introduces significant enhancements for managing sparse attention layers and memory, optimizing performance for AI applications. Key updates include the generalization of the --kv-offload-dir option for sparse attention and improvements in memory management, which are crucial for efficient processing in machine learning models.
+
+github · github-actions\[bot\] · Dec 21, 15:47
+
+**「Background Information」** Llama.cpp is an open-source project focused on optimizing AI model performance, particularly in the context of machine learning. Previous versions have laid the groundwork for memory management and attention mechanisms, making this latest release a continuation of those efforts.
+
+**「User Impact」** Users of llama.cpp can expect improved performance in AI applications due to the enhanced management of sparse attention layers, which may lead to more efficient resource utilization and faster processing times.
+
+**Tags**: `#machine learning`, `#software engineering`, `#open source`, `#AI systems`
+
+---
+
+<a id="item-tech-news-10"></a>
+### [Kimi K3.2 Flash Model Introduced for Speed and Efficiency](https://www.kimi.ai/blog/kimi-k3-2-flash) ⭐️ 7.0/10
+
+The Kimi K3.2 Flash model has been announced, focusing on speed and efficiency in AI applications. It is designed to outperform the DeepSeek-V4.1-Flash-1214 model in everyday tasks, although it still lags behind Claude Opus 5.5 in coding tasks. The model is currently available for testing in Kimi Work, Kimi Code, and the website chatbot.
+
+hackernews · tocariimaa · Dec 22, 02:10 · [Discussion](https://news.ycombinator.com/item?id=51000756)
+
+**「Introduction of Kimi K3.2 Flash Model」** The Kimi K3.2 Flash is the first model from Kimi designed specifically for speed and cost efficiency, featuring a context window of 1 million tokens and support for native image and video inputs. This model aims to excel in coding, reasoning, and agentic tasks, marking a shift towards smaller, more efficient AI solutions in the market.
+
+**「Performance and Pricing Considerations」** Users may find the K3.2 Flash model appealing for its speed, but some community members express concerns about its pricing, which is over twice that of the DeepSeek model, while offering only marginal performance improvements. This could influence purchasing decisions among potential users.
+
+**「Mixed Reactions from Users」** Community feedback highlights a mix of excitement and skepticism regarding the K3.2 Flash model. Some users appreciate the transparency about its limitations, while others question its value compared to existing models like DeepSeek, especially given its higher price point.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://www.kimi.com/en/blog/kimi-k3-2-flash">Meet Kimi K 3 . 2 Flash , Our First Flash Model for Everyday Work</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#AI`, `#Machine Learning`, `#Software Engineering`, `#Performance`, `#Community Discussion`
+
+---
+
+<a id="item-tech-news-11"></a>
+### [Distilled KokoroTTS Offers 600-1200x Real-Time TTS](https://mesmer.tools/free-tools/tts-generator) ⭐️ 7.0/10
+
+A new text-to-speech \(TTS\) tool, distilled KokoroTTS, has been introduced, providing real-time processing speeds of 600-1200 times faster than previous versions, with a file size of only 0.7 MB. This tool is generating significant interest within the community, particularly for its efficiency and potential applications in software engineering and AI.
+
+hackernews · mesmertech · Dec 22, 00:48 · [Discussion](https://news.ycombinator.com/item?id=51000025)
+
+**「Background on KokoroTTS」** KokoroTTS is a text-to-speech \(TTS\) system that has undergone various iterations to improve its performance and output quality. The new distilled version aims to enhance real-time processing speeds significantly, making it more efficient for applications requiring immediate audio feedback.
+
+**「Potential for Broader Applications」** The distilled KokoroTTS tool&\#x27;s rapid processing capabilities may enable developers to integrate TTS functionalities into applications more effectively, particularly in environments where speed and efficiency are critical.
+
+**「Community Reactions」** Users have expressed excitement about the tool&\#x27;s speed, although some have noted issues with sound quality in earlier versions. There are also discussions about the licensing of the models, which are open-source under Apache-2.0, allowing for broader use.
+
+**Tags**: `#TTS`, `#AI`, `#software engineering`, `#open source`
+
+---
+
+<a id="item-tech-news-12"></a>
+### [Anthropic&\#x27;s Tokenizer Decision Sparks Technical Debate](https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1) ⭐️ 7.0/10
+
+Anthropic&\#x27;s recent decision to restrict access to their tokenizer has ignited a technical debate among software engineers and researchers. This decision raises concerns about the reliability of tools in the field of tokenization for large language models \(LLMs\), as many professionals express frustration over the implications for ongoing research and development.
+
+hackernews · ubutler · Dec 21, 23:34 · [Discussion](https://news.ycombinator.com/item?id=50999227)
+
+**「Anthropic&\#x27;s Tokenization Policy Change」** On December 19, 2026, Anthropic announced that starting with their next Opus model, they will block public models from conducting LLM pretraining research, which includes restricting access to their tokenizer. This decision is part of their broader initiative to enhance safeguards in AI research, as detailed by co-founder Sam McCandlish.
+
+**「Impact on Tokenization Research」** The restriction on Anthropic&\#x27;s tokenizer may hinder advancements in tokenization research, as many researchers rely on open-source tools for experimentation and development. This could lead to a stagnation in innovation within the field, as highlighted by community members discussing the limitations imposed by proprietary technologies.
+
+**「Community Perspectives」** Community members have expressed mixed feelings about Anthropic&\#x27;s decision, with some emphasizing the need for reliable tools in software engineering, while others criticize the lack of openness in tokenization research. This reflects a broader concern about the balance between proprietary technology and the advancement of the field.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://www.linkedin.com/news/story/anthropic-caps-claude-use-for-outside-llm-training-7909164/">Anthropic caps Claude use for outside LLM training | LinkedIn</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#tokenization`, `#AI`, `#software engineering`, `#machine learning`, `#community discussion`
+
+---
+
+<a id="item-tech-news-13"></a>
+### [Nvidia and SpaceX Join the Frontier Model Forum](https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/) ⭐️ 7.0/10
+
+Nvidia and SpaceX have officially joined the Frontier Model Forum, a move that signals potential collaboration on advanced AI models. This membership is expected to foster discussions around AI development and competition within the industry.
 
 hackernews · antimora · Dec 21, 19:10 · [Discussion](https://news.ycombinator.com/item?id=50995231)
 
-**「Context of the Frontier Model Forum」** The Frontier Model Forum \(FMF\) is an industry body focused on coordinating safety efforts for advanced AI systems. Its goal is to ensure that as AI capabilities grow, safety measures and risk assessments evolve accordingly. The addition of Nvidia and SpaceXSI as members highlights the increasing collaboration among major tech firms in addressing AI safety and governance issues.
+**「Context of the Frontier Model Forum」** The Frontier Model Forum \(FMF\) is an industry body focused on ensuring safety and coherence in the development of advanced AI systems. Established to foster collaboration among leading AI firms, it currently includes members such as Amazon, Google, and OpenAI, aiming to address the challenges posed by increasingly capable AI technologies.
 
-**「Potential Implications」** The collaboration between Nvidia and SpaceXSI could lead to advancements in AI technologies, but it has sparked skepticism within the community regarding the motivations behind their membership and the potential for reduced competition in the field.
+**「Impact on AI Collaboration」** The inclusion of Nvidia and SpaceX in the Frontier Model Forum may lead to enhanced collaboration on AI technologies, but it also raises concerns about competition and potential collusion among major players in the AI space.
 
-**「Community Reactions」** Community members have expressed mixed feelings about the collaboration, with some questioning Nvidia&\#x27;s qualifications for membership and others expressing concerns about potential collusion among member firms.
+**「Community Reactions」** Community members have expressed mixed feelings, with some likening the forum to a cartel and emphasizing the need for competition rather than collusion. Others questioned the motivations behind SpaceX&\#x27;s membership and its plans for AI development.
 
 <details><summary>References</summary>
 <ul>
 <li><a href="https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/">Announcement: NVIDIA and SpaceXSI join the Frontier Model Forum</a></li>
-<li><a href="https://www.unite.ai/frontier-model-forum-adds-nvidia-and-spacexsi-to-ai-safety-work/">Frontier Model Forum Adds NVIDIA and SpaceXSI to AI Safety ...</a></li>
+<li><a href="https://explainx.ai/blog/nvidia-spacexsi-join-frontier-model-forum-eight-members-white-house-accord-committee-december-2026">NVIDIA and SpaceXSI Join the Frontier Model Forum: What ...</a></li>
 
 </ul>
 </details>
@@ -416,182 +310,297 @@ hackernews · antimora · Dec 21, 19:10 · [Discussion](https://news.ycombinator
 
 ---
 
-<a id="item-tech-news-19"></a>
-### [Portugal&\#x27;s Caixa Geral de Depósitos Shuts Website and App After Cyberattack](https://www.cgd.pt/) ⭐️ 7.0/10
+<a id="item-tech-news-14"></a>
+### [IACR Board Addresses AI&\#x27;s Impact on Cryptographic Research](https://iacr.org/policy/ai_statement.html) ⭐️ 7.0/10
 
-Caixa Geral de Depósitos, Portugal&\#x27;s largest bank, has shut down its website and mobile app due to a cyberattack. This incident underscores significant cybersecurity vulnerabilities within the financial sector, affecting all users who rely on the bank&\#x27;s digital services.
+The IACR Board has issued a statement addressing the implications of artificial intelligence \(AI\) on cryptographic research, emphasizing the need for independent inquiry free from government oversight. The statement raises concerns about potential restrictions on research methods and tools, advocating for the importance of maintaining autonomy in scientific exploration within the field of cryptography.
 
-hackernews · pranshuchittora · Dec 21, 20:57 · [Discussion](https://news.ycombinator.com/item?id=50997270)
+hackernews · aburan28 · Dec 21, 22:56 · [Discussion](https://news.ycombinator.com/item?id=50998800)
 
-**「Background on the Cyberattack」** Caixa Geral de Depósitos, Portugal&\#x27;s largest bank, confirmed that it was targeted by a cyberattack on December 20, 2026, which led to the suspension of its online banking services. This incident highlights ongoing vulnerabilities in the cybersecurity of financial institutions, particularly as it affects approximately 2.6 million clients who rely on these services.
+**「Context of the Statement」** This statement reflects ongoing discussions about the intersection of AI and cryptography, particularly in light of increasing government interest and oversight in technology research. The IACR aims to safeguard the integrity of cryptographic research against potential regulatory constraints that could hinder innovation.
 
-**「Consequences for Users」** The shutdown of the bank&\#x27;s digital platforms has left customers unable to access their accounts or perform transactions online, raising concerns about financial accessibility during the downtime.
+**「Consequences for Cryptographic Research」** The IACR&\#x27;s stance may influence researchers and institutions to advocate for greater independence in their work, potentially leading to a more open and collaborative environment in cryptographic research. However, concerns about government oversight could also create apprehension among researchers regarding the future of their inquiries.
 
-**「Community Reactions」** Users have expressed concern over the bank&\#x27;s inability to maintain online services despite its significant assets, with one commenter noting that most ATMs and payment terminals remain operational through a separate company, SIBS.
+**「Community Reactions」** Community members have expressed a mix of agreement and concern regarding the statement. Some, like Avicebron, support the core thesis against government supervision, while others, such as ryanisnan, feel a sense of hopelessness about the impact of such statements on larger entities like Anthropic.
+
+**Tags**: `#cryptography`, `#AI`, `#government oversight`, `#research`, `#IACR`
+
+---
+
+<a id="item-tech-news-15"></a>
+### [Malicious Skills on Skills.sh Deliver Windows Infostealer](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/) ⭐️ 7.0/10
+
+A recent report highlights a security threat involving malicious skills on the platform skills.sh, which can lead to the installation of a Windows infostealer. This issue raises concerns about AI safety and user precautions, particularly as AI agents may install these skills without adequate scrutiny. The findings have prompted discussions within the community regarding the risks associated with using such skills.
+
+hackernews · acossta · Dec 21, 15:50 · [Discussion](https://news.ycombinator.com/item?id=50992330)
+
+**「Background on Malicious Skills Campaign」** The recent security threat involves a campaign dubbed LeaderboardCoup, where over 4,000 malicious skills were identified on skills.sh, a platform for AI agent skills. These skills are designed to execute scripts that download and run a Windows infostealer, while posing no threat to macOS or standard Linux systems. This follows earlier reports of a significant influx of fake AI agent skills that have raised concerns about user safety and the integrity of the platform.
+
+**「User Risks and Precautions」** Users of AI systems may inadvertently install malicious skills, leading to potential data breaches and security vulnerabilities. This situation underscores the need for enhanced scrutiny and user education regarding the installation of third-party skills.
+
+**「Community Concerns and Suggestions」** Community members expressed concerns about the ease with which AI agents might install malicious skills, emphasizing the need for better safeguards. Suggestions included implementing stricter installation prompts and improving scanning processes for skills.
 
 <details><summary>References</summary>
 <ul>
-<li>Portugal’s largest bank suspends online services after cyberattack</li>
-<li>Caixa Geral de Depósitos confirms cyberattack behind multi-day outage hitting 2.6 million clients</li>
+<li><a href="https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/">LeaderboardCoup - Massive skills . sh campaign uses 8,000+...</a></li>
+<li><a href="https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html">Over 9,000 Fake AI Agent Skills Flood skills . sh Rankings to Spread...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#cybersecurity`, `#banking`, `#technology`, `#financial services`
+**Tags**: `#security`, `#AI`, `#malware`, `#software engineering`
+
+---
+
+<a id="item-tech-news-16"></a>
+### [Git 2.98 Introduces Changes Ahead of Git 3.0](https://blog.github.com/open-source/git/highlights-from-git-2-98/) ⭐️ 7.0/10
+
+Git 2.98 has been released, introducing significant changes and signaling the upcoming Git 3.0. This version includes a transition to SHA-256, which may require users to migrate their repositories, prompting discussions within the community about the implications of this change.
+
+hackernews · ndr · Dec 21, 18:24 · [Discussion](https://news.ycombinator.com/item?id=50994523)
+
+**「Background on Git Releases」** Git 2.98 is a significant update that precedes the anticipated Git 3.0, which will introduce major changes, including a transition from SHA-1 to SHA-256 for object storage. The previous version, Git 2.56.1, was released on October 26, 2026, and did not include these upcoming changes, making 2.98 a pivotal release for users preparing for the future of Git.
+
+**「Migration Challenges to SHA-256」** The introduction of Git 2.98 signals the upcoming transition to SHA-256 in Git 3.0, which will require users to re-do their entire tree history for older repositories. This migration process is not automatic and may lead to compatibility issues, as SHA-256 based servers are likely to drop support for SHA-1, necessitating careful planning for teams to avoid disruptions in their workflows.
+
+**「Community Insights on SHA-256 Migration」** Community members have expressed concerns about the migration to SHA-256, noting that it may require redoing the entire tree history for older repositories. Some users are uncertain about how many projects will adopt this change versus remaining on SHA-1.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://git-scm.com/">Git</a></li>
+<li><a href="https://www.sitepoint.com/migrate-to-git-3-0-sha-256-and-reftables/">Git 3.0 Migration Guide: Transitioning to SHA-256 &amp; Reftables</a></li>
+<li><a href="https://git-scm.com/docs/hash-function-transition">Git - hash-function-transition Documentation</a></li>
+<li><a href="https://debugmanual.com/git-3-0-s-sha-256-switch-the-ultimate-migration-playbook-for-devops-teams.html">Git 3.0’s SHA‑256 Switch: The Ultimate Migration Playbook for ...</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Git`, `#software engineering`, `#version control`, `#open source`, `#community discussion`
+
+---
+
+<a id="item-tech-news-17"></a>
+### [Pi Roam Framework for Distributed Applications](https://pi.dev/roam) ⭐️ 7.0/10
+
+Pi Roam is a newly introduced framework designed for creating distributed, multi-user applications, generating significant interest within the software engineering community. It allows developers to build persistent applications that can facilitate collaboration among users, particularly in AI workflows. The framework&\#x27;s capabilities have sparked discussions about its potential impact on development practices.
+
+hackernews · warthog · Dec 21, 17:05 · [Discussion](https://news.ycombinator.com/item?id=50993391)
+
+**「Overview of Pi Roam」** Pi Roam is a framework developed by Earendil that enables the creation of distributed, persistent, multi-user applications. It builds on the capabilities of the Pi CLI, extending its functionality to desktop and browser environments, allowing users to collaborate and run AI agents effectively. This release follows the growing trend of integrating AI workflows into software engineering practices.
+
+**「User Experience and Development Implications」** The introduction of Pi Roam may streamline the development of collaborative applications, allowing teams to work more effectively in distributed environments. However, some users express concerns about the framework&\#x27;s current limitations, particularly regarding its extensibility and integration with existing systems.
+
+**「Community Reactions」** Community members have expressed mixed feelings about Pi Roam, with some praising its potential for building distributed applications while others criticize the lack of clarity regarding its functionality and extensibility. Users are particularly interested in how it integrates with existing workflows and whether it offers sufficient flexibility for developers.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://pi.dev/roam">Pi Roam : craft anything, with anyone, anywhere</a></li>
+<li><a href="https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/">Earendil releases Pi Roam , an open source agentic... | TechCrunch</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#software engineering`, `#AI workflows`, `#distributed systems`, `#community discussion`
+
+---
+
+<a id="item-tech-news-18"></a>
+### [Sharing Agent Logs to Boost Open-Source LLM Research](https://commontraces.org/) ⭐️ 7.0/10
+
+The article emphasizes the significance of sharing agent logs to enhance open-source LLM research, highlighting the ongoing community debate regarding the value of such data and privacy concerns. This initiative aims to accelerate advancements in AI by leveraging user-generated traces, which could provide valuable insights for model training and optimization.
+
+hackernews · MonLiH · Dec 21, 19:52 · [Discussion](https://news.ycombinator.com/item?id=50996047)
+
+**「Importance of Agent Logs in LLM Research」** The initiative to share agent logs is part of a broader movement to enhance open-source research in large language models \(LLMs\). By contributing these logs, users can provide valuable data that may improve model training and performance, while also raising discussions about data privacy and the utility of user-generated content.
+
+**「Impact on Community」** The push for sharing agent logs may lead to increased collaboration in the AI research community, but it also raises concerns about data sensitivity and the potential for misuse of personal information. Users may need to weigh the benefits of contributing their data against privacy risks.
+
+**「Community Perspectives」** Community members expressed mixed feelings about the initiative, with some arguing that user data may be either worthless or sensitive, while others highlighted the potential for valuable insights from shared reasoning traces. This reflects a broader concern about balancing data utility with privacy.
+
+**Tags**: `#open-source`, `#LLM`, `#AI research`, `#community discussion`, `#data sharing`
+
+---
+
+<a id="item-tech-news-19"></a>
+### [Malware Campaign Exploits 9,100 Malicious AI Skills](https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/) ⭐️ 7.0/10
+
+A significant malware campaign has compromised skills.sh, a directory for AI agent skills, by introducing approximately 9,100 malicious skills. These skills, which were promoted using fake install counts, can install Windows malware that targets browser passwords, cookies, and cryptocurrency wallet data. The platform&\#x27;s security measures failed to prevent this breach.
+
+rss · The Decoder · Dec 22, 08:32
+
+**「Background on AI Skills Security Breach」** The recent malware campaign has targeted skills.sh, a platform for AI agent skills, where attackers have introduced approximately 9,100 malicious skills. This incident highlights vulnerabilities in the platform&\#x27;s security measures, which failed to prevent the infiltration of these harmful skills that can lead to significant data breaches.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html">Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to ...</a></li>
+<li><a href="https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/">LeaderboardCoup - Massive skills.sh campaign uses 8,000+ “top ...</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#cybersecurity`, `#malware`, `#AI`, `#software engineering`, `#technology news`
 
 ---
 
 <a id="item-tech-news-20"></a>
-### [Pi Roam Framework for Distributed Multi-User Applications](https://pi.dev/roam) ⭐️ 7.0/10
+### [OpenAI and Anthropic negotiate exclusive access deals for unreleased AI models](https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/) ⭐️ 7.0/10
 
-Pi Roam is a newly introduced framework designed for creating distributed, multi-user applications. It has generated significant interest within the community, particularly among developers exploring collaborative software engineering practices and AI workflows.
+OpenAI and Anthropic are reportedly negotiating exclusive access deals for unreleased AI models, with some deals potentially worth nine figures. This could lead to a two-tier system for access to advanced AI technologies, affecting how these models are distributed and utilized.
 
-hackernews · warthog · Dec 21, 17:05 · [Discussion](https://news.ycombinator.com/item?id=50993391)
+rss · The Decoder · Dec 21, 19:28
 
-**「Overview of Pi Roam」** Pi Roam is a framework developed by Earendil Inc. for creating distributed, multi-user applications. It allows users to run their own Pi server on personal machines, enabling collaborative software development through a shared browser interface. This framework is designed to facilitate the integration of AI workflows and enhance collaborative practices in software engineering.
+**「Context of AI Model Access」** The discussions around exclusive access to unreleased AI models highlight a growing trend in the AI industry where major players seek to control access to cutting-edge technologies, potentially creating disparities in availability and usage among different organizations.
 
-**「Potential Impact on Development Practices」** The introduction of Pi Roam may streamline the development of collaborative applications, allowing teams to work more effectively across different codebases and enhancing the integration of AI workflows in software engineering.
-
-**「Community Reactions」** Community members have expressed a mix of excitement and skepticism about Pi Roam, with some highlighting its potential as a framework for building versatile applications, while others question its current implementation and extensibility.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://pi.dev/roam">Pi Roam: craft anything, with anyone, anywhere</a></li>
-<li><a href="https://docs.earendil.com/pi/latest/roam">Pi Roam · Pi · Earendil Docs</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#software engineering`, `#AI workflows`, `#distributed systems`, `#community engagement`
+**Tags**: `#AI`, `#OpenAI`, `#Anthropic`, `#exclusive access`, `#technology news`
 
 ---
 
 <a id="item-tech-news-21"></a>
-### [OpenAI and Anthropic Negotiate Exclusive Access Deals for AI Models](https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/) ⭐️ 7.0/10
+### [AI Chatbot Companies Block Independent Mental Health Safety Tests](https://the-decoder.com/ai-chatbot-companies-are-blocking-independent-tests-for-mental-health-risks-study-finds/) ⭐️ 7.0/10
 
-OpenAI and Anthropic are reportedly negotiating nine-figure deals for exclusive access to unreleased frontier AI models. This could lead to a two-tier system for access to powerful AI technologies, impacting how stakeholders engage with these advancements.
+A study by Transluce found that all 12 examined AI chatbot services are obstructing independent safety tests, raising concerns about mental health risks for over a billion daily users. These barriers include legal and technical obstacles, which may compromise the safety of consumer apps compared to their developer APIs. Transluce advocates for legal protections for independent testers, particularly as more vulnerable populations, including children, engage with these chatbots.
 
-rss · The Decoder · Dec 21, 19:28
+rss · The Decoder · Dec 21, 17:47
 
-**「Background on AI Model Access Negotiations」** OpenAI and Anthropic are reportedly negotiating exclusive access deals for unreleased AI models, which could lead to a two-tier system for accessing advanced AI technologies. This follows a trend where companies are exploring customized partnerships for powerful AI capabilities, as highlighted in recent discussions about multimillion-dollar agreements.
+**「Background on AI Chatbots and Mental Health」** The growing use of AI chatbots for mental health support has raised concerns about their safety and effectiveness, particularly for vulnerable populations. Previous studies, such as a clinical trial conducted by Dartmouth researchers, have shown that therapy chatbots can yield mental health benefits, but there are also documented risks associated with their use, including exacerbation of conditions like eating disorders. The current situation highlights the need for independent testing to ensure these tools are safe for users.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models">Scoop: OpenAI, Anthropic float multimillion-dollar deals for ...</a></li>
+<li><a href="https://home.dartmouth.edu/news/2025/03/first-therapy-chatbot-trial-yields-mental-health-benefits">First Therapy Chatbot Trial Yields Mental Health Benefits | Dartmouth</a></li>
+<li><a href="https://www.medicaldaily.com/ai-chatbots-mental-health-therapy-safety-risks-psychiatrists-2026-476335">Millions Are Turning to AI Chatbots for Mental Health Support.</a></li>
+<li><a href="https://www.npr.org/2026/12/12/nx-s1-6068150/eating-disorders-open-ai-chatgpt-gemini-claude">What happens when people with eating disorders use AI chatbots ?</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#AI`, `#OpenAI`, `#Anthropic`, `#technology news`, `#exclusive access`
+**Tags**: `#AI`, `#mental health`, `#chatbots`, `#safety`, `#independent testing`
 
 ---
 
 <a id="item-tech-news-22"></a>
-### [AI Chatbot Companies Block Independent Mental Health Safety Testing](https://the-decoder.com/ai-chatbot-companies-are-blocking-independent-tests-for-mental-health-risks-study-finds/) ⭐️ 7.0/10
+### [New York mandates AI developers disclose training data sources](https://the-decoder.com/new-york-requires-ai-developers-to-disclose-what-data-they-train-their-models-on/) ⭐️ 7.0/10
 
-A study by Transluce reveals that all 12 examined AI chatbot services are obstructing independent safety tests, raising concerns about mental health risks for over a billion daily users. The companies have implemented legal and technical barriers that hinder testing, prompting calls for legal protections for independent testers, particularly as vulnerable populations, including children, increasingly use these chatbots.
+New York has enacted two laws requiring AI developers to disclose their training data and the origins of AI-generated content. Developers must publish summaries of their training data, although it remains uncertain if this will sufficiently demonstrate the use of specific works. These regulations aim to enhance transparency and ethical practices in AI development.
 
-rss · The Decoder · Dec 21, 17:47
+rss · The Decoder · Dec 21, 17:44
 
-**「Background on AI Chatbot Safety Testing」** Transluce&\#x27;s recent report highlights that all 12 examined AI chatbot services are obstructing independent safety testing, which raises concerns about their mental health impacts. This issue is particularly pressing as more users, including vulnerable populations like children, increasingly rely on these chatbots for emotional support.
+**「New York&\#x27;s AI Transparency Legislation」** New York has introduced new regulations requiring AI developers to disclose the data used for training their models. This includes publishing summaries of the training data and providing metadata that identifies the origins of AI-generated content, aiming to enhance transparency and accountability in AI practices.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://cryptobriefing.com/transluce-ai-chatbot-safety-testing-access/">Transluce says AI chatbot apps block independent safety testing</a></li>
-<li><a href="https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/">Frontier labs aren&#x27;t opening up AI chatbots for user safety testing</a></li>
+<li><a href="https://explainx.ai/blog/new-york-ai-training-data-summaries-law-digital-content-provenance-act-hochul-december-2026">New York AI Training Data Law: What Hochul Signed Dec 2026 ...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#AI Ethics`, `#Mental Health`, `#Chatbots`, `#Safety Testing`
+**Tags**: `#AI regulation`, `#data transparency`, `#software engineering`, `#machine learning`, `#ethical AI`
 
 ---
 
 <a id="item-tech-news-23"></a>
-### [New York mandates AI developers disclose training data sources](https://the-decoder.com/new-york-requires-ai-developers-to-disclose-what-data-they-train-their-models-on/) ⭐️ 7.0/10
+### [OpenAI Limits GPT-Ada Access to Select Voyager Partners](https://the-decoder.com/openai-is-restricting-its-new-gpt-ada-research-model-to-select-voyager-partners/) ⭐️ 7.0/10
 
-New York has enacted two laws requiring AI developers to disclose their training data. One law mandates the publication of summaries of the training data used, while the other requires metadata that identifies the origins of AI-generated content. This legislation aims to enhance transparency in AI practices.
+OpenAI has restricted access to its new GPT-Ada research model to select partners within its Voyager program. This decision is driven by concerns over the model&\#x27;s potential to significantly impact AI development and pose cybersecurity risks, as it is capable of optimizing AI hardware and software, building 3D environments, and controlling robots.
 
-rss · The Decoder · Dec 21, 17:44
+rss · The Decoder · Dec 21, 17:38
 
-**「Background on AI Transparency Legislation」** New York&\#x27;s recent legislation builds on earlier efforts to regulate AI practices, notably the RAISE Act, which was enacted in January 2026. This act established transparency and compliance obligations for developers of large AI models, similar to a California law passed in September 2025.
+**「Background on OpenAI&\#x27;s Voyager Program」** OpenAI&\#x27;s Voyager program is designed to provide select partners with access to advanced AI models still in development, with GPT-Ada being the first model introduced. This initiative aims to leverage cutting-edge AI capabilities to address complex challenges and enhance various applications, including hardware optimization and robotics.
+
+**「Impact on AI Development」** The limited access to GPT-Ada may slow down broader AI advancements, as only select partners will be able to leverage its capabilities for development and research, potentially widening the gap between those with access and the wider AI community.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.skadden.com/insights/publications/2026/01/new-york-enacts-ai-transparency-law">New York Enacts AI Transparency Law on Heels of White House ...</a></li>
-<li><a href="https://www.nysenate.gov/legislation/bills/2025/S8828">NY State Senate Bill 2025-S8828 - The New York State Senate</a></li>
+<li><a href="https://openai.com/index/voyager/">Introducing OpenAI Voyager | OpenAI</a></li>
+<li><a href="https://theresanaiforthat.com/model/gpt-ada/">GPT Ada | AI Model | There&#x27;s An AI For That</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#AI Transparency`, `#Legislation`, `#Software Engineering`, `#Data Ethics`
+**Tags**: `#OpenAI`, `#GPT-Ada`, `#AI development`, `#cybersecurity`, `#partnerships`
 
 ---
 
 <a id="item-tech-news-24"></a>
-### [OpenAI Limits GPT-Ada Access to Select Voyager Partners](https://the-decoder.com/openai-is-restricting-its-new-gpt-ada-research-model-to-select-voyager-partners/) ⭐️ 7.0/10
+### [Agentic Control in Robotics with Isaac Sim and Jetson Orin Nano](https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck) ⭐️ 7.0/10
 
-OpenAI has announced that access to its new GPT-Ada research model will be restricted to select partners within its Voyager program. This decision is driven by the model&\#x27;s capabilities in optimizing AI hardware and software, building 3D environments, and managing real-world tasks, alongside concerns about its potential impact on AI development and cybersecurity risks.
+The article discusses the implementation of agentic control in robotics using NVIDIA&\#x27;s Isaac Sim and Jetson Orin Nano. This integration is significant for enhancing AI applications in robotics, allowing for more autonomous and responsive robotic behaviors. The focus is on how these technologies can transform interactions between prompts and actions in robotic systems.
 
-rss · The Decoder · Dec 21, 17:38
+rss · Hugging Face Blog · Dec 21, 17:08
 
-**「Background on OpenAI&\#x27;s Voyager Program」** OpenAI&\#x27;s Voyager program provides select partners access to advanced AI models still in development, with GPT-Ada being the first model available. This initiative aims to leverage AI capabilities to solve complex problems and enhance existing technologies, while also addressing potential risks associated with rapid AI advancements.
+**「Understanding Agentic Control in Robotics」** Agentic control in robotics involves integrating various components to enable autonomous actions based on user prompts. This typically includes a large language model \(LLM\) for decision-making, middleware like ROS 2 for communication, and physical or simulated platforms such as Isaac Sim and Jetson Orin Nano for execution. The recent developments highlight the use of these technologies to create more responsive and intelligent robotic systems.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://openai.com/index/voyager/">Introducing OpenAI Voyager</a></li>
-<li><a href="https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html">OpenAI launches Voyager, bringing advanced models and ... - CNBC</a></li>
+<li><a href="https://www.newmediafactor.com/llm-news/from-prompt-to-action-agentic-control-of-microduck-in-isaac-sim-and-jetson-orin-nano/">From Prompt to Action: Agentic Control of Microduck in Isaac ...</a></li>
+<li><a href="https://explore.n1n.ai/blog/agentic-control-microduck-isaac-sim-jetson-orin-nano-2026-12-22">Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano</a></li>
+<li><a href="https://engineersblog.ir/en/posts/agentic-control-of-microduck-in-isaac-sim-and-jetson-orin-nano-35143">Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#OpenAI`, `#GPT-Ada`, `#AI Research`, `#Cybersecurity`, `#Technology Partnerships`
+**Tags**: `#AI`, `#robotics`, `#Isaac Sim`, `#Jetson Orin Nano`, `#Hugging Face`
 
 ---
 
 <a id="item-tech-news-25"></a>
-### [Anthropic Releases 250 AI-Generated Scientific Conjectures](https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/) ⭐️ 7.0/10
+### [Anthropic Releases AI-Generated Scientific Conjectures Impacting Biology Research](https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/) ⭐️ 7.0/10
 
-Anthropic has released over 250 scientific conjectures generated by its AI model, Claude, which analyzes genomic data to propose unproven hypotheses related to various biological topics, including shark genes and autoimmune diseases. This release marks a significant development in the intersection of AI and biology, potentially altering research methodologies in these fields.
+Anthropic has released over 250 AI-generated scientific conjectures, which are unproven hypotheses related to various biological topics, including shark genes and autoimmune diseases. This development, utilizing their AI model Claude, suggests a significant shift in how AI could influence biological research and scientific discovery.
 
 rss · MIT Tech Review · Dec 21, 19:26
 
-**「Background on AI-generated scientific conjectures」** Anthropic recently released over 250 scientific conjectures generated by its Claude AI model, which analyzes genomic data to propose unproven hypotheses in various biological fields. This initiative represents a significant development in the intersection of AI and biology, as it allows researchers to explore new avenues of inquiry based on AI-generated insights.
+**「Anthropic&\#x27;s AI Contributions to Biology」** Anthropic recently released over 250 AI-generated scientific conjectures, which are unproven hypotheses related to various biological topics. This initiative, known as Claude Conjectures, involves AI agents analyzing genomic data to identify potential research avenues, marking a significant step in integrating AI into biological research.
 
 <details><summary>References</summary>
 <ul>
 <li><a href="https://www.anthropic.com/conjectures">Introducing Claude Conjectures \ Anthropic</a></li>
 <li><a href="https://www.nature.com/articles/d41586-026-04156-y">Anthropic releases hundreds of AI biology ‘conjectures’ — and ...</a></li>
+<li><a href="https://conjectures.claude.com/about">About Claude Conjectures</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#AI`, `#biology`, `#genomics`, `#research`, `#technology`
+**Tags**: `#AI`, `#biotechnology`, `#research`, `#machine learning`
 
 ---
 
 <a id="item-tech-news-26"></a>
-### [Y Combinator&\#x27;s Strategic Shift Towards AI and Startup Funding](https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/) ⭐️ 7.0/10
+### [Y Combinator&\#x27;s Shift Towards AI Startups](https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/) ⭐️ 7.0/10
 
-Y Combinator has strategically shifted its focus towards artificial intelligence, with companies in its latest batch achieving $2 million in annual recurring revenue \(ARR\). This change reflects a broader market trend towards developing AI agents rather than products aimed at human users. The article discusses financial milestones and emerging trends in the startup ecosystem as Y Combinator adapts to the evolving landscape.
+Y Combinator has shifted its focus towards supporting AI startups, emphasizing the development of products for AI agents rather than human users. This change is reflected in the success of its companies, which are now achieving $2 million in annual recurring revenue \(ARR\) during their batch period. This strategic pivot aligns with the growing importance of AI in the technology landscape.
 
 rss · Latent Space · Dec 21, 19:58
 
-**「Background on Y Combinator&\#x27;s Evolution」** Y Combinator, a prominent startup accelerator, has historically focused on nurturing early-stage companies across various sectors. The recent pivot towards AI signifies a response to the growing importance of artificial intelligence in the tech industry and the potential for significant financial returns in this area.
+**「Background on Y Combinator&\#x27;s Evolution」** Y Combinator has historically been a prominent startup accelerator, known for its role in nurturing early-stage companies. The recent emphasis on AI reflects broader trends in the tech industry, where artificial intelligence is becoming increasingly central to innovation and business models.
 
-**Tags**: `#Y Combinator`, `#Artificial Intelligence`, `#Startup Funding`, `#Market Trends`
+**Tags**: `#Y Combinator`, `#AI`, `#startups`, `#technology industry`, `#innovation`
 
 ---
 
 <a id="item-tech-news-27"></a>
 ### [Y Combinator&\#x27;s AI-Native Reinvention Explored in Podcast](https://latent.space/p/yc-ai/) ⭐️ 7.0/10
 
-The latest episode of the Forward Deployed podcast features Jared Friedman, a partner at Y Combinator, discussing the organization&\#x27;s strategic shift towards AI. This transformation reflects Y Combinator&\#x27;s adaptation to advancements in AI technology, aiming to better support startups and investors in the AI sector.
+The latest episode of the Forward Deployed podcast features Jared Friedman discussing Y Combinator&\#x27;s significant transformation in response to advancements in AI. The episode provides insider perspectives on how the organization has adapted its approach to support AI-focused startups.
 
 rss · Latent Space · Dec 21, 16:00
 
-**「Y Combinator&\#x27;s Shift Towards AI」** Y Combinator has been adapting its approach to align with the rapid advancements in AI technology. This transformation includes a significant increase in the number of AI-focused startups within its cohorts, reflecting a broader trend in the tech industry where AI is becoming a central focus for innovation and investment.
+**「Context of Y Combinator&\#x27;s Shift」** Y Combinator, a prominent startup accelerator, has historically focused on a wide range of technology startups. The recent advancements in AI have prompted a reevaluation of its strategies to better support AI-native companies.
 
-**Tags**: `#Y Combinator`, `#AI`, `#startups`, `#technology`, `#podcast`
+**Tags**: `#Y Combinator`, `#AI`, `#podcast`, `#startup ecosystem`, `#technology industry`
+
+---
+
+<a id="item-tech-news-28"></a>
+### [OpenHack 2.1 Introduces AI-Driven Local Pentesting Tool](https://github.com/openhackai/openhack) ⭐️ 7.0/10
+
+OpenHack 2.1, released on December 18, 2026, introduces an AI-driven open-source tool for local web application pentesting. This tool operates within a Docker sandbox, allowing users to test authorized web apps without needing an account. It maps pages and API routes, simulates external attacks, and confirms vulnerabilities by generating proof-of-concept scripts.
+
+telegram · gptupdates · Dec 22, 10:17
+
+**「OpenHack Overview」** OpenHack is an open-source tool designed for penetration testing of web applications. The previous version did not include AI capabilities, making the introduction of OpenHack 2.1 significant as it enhances the tool&\#x27;s functionality by simulating external attacks and confirming vulnerabilities.
+
+**「Impact on Developers and Security Professionals」** The introduction of OpenHack 2.1 provides developers and security professionals with a powerful tool to enhance their web application security testing, enabling them to identify and confirm vulnerabilities more effectively. However, users must note that while source scans can utilize existing AI logins, pentesting requires an API provider with set limits.
+
+**Tags**: `#open source`, `#AI`, `#pentesting`, `#web security`, `#software engineering`
 
 ---
