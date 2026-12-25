@@ -5,62 +5,90 @@ date: 2026-12-25
 lang: en
 ---
 
-> From 40 items, 14 important content pieces were selected
+> From 71 items, 21 important content pieces were selected
 
 ---
 
 **Technology News**
-1. [Hackintosh with AMD RDNA3 GPUs and Metal Driver Achieved](#item-tech-news-1) ⭐️ 8.0/10
-2. [Nvidia Transitions to Frontier AI Model Company](#item-tech-news-2) ⭐️ 8.0/10
-3. [Backdoor Discovered in Anacron Package Affecting Linux Distributions](#item-tech-news-3) ⭐️ 8.0/10
-4. [New Diagnostic Technology Identifies Four Diseases in One Hour with Minimal Blood Sample](#item-tech-news-4) ⭐️ 8.0/10
-5. [Yandex Launches GLM 5.4 for Autonomous Multi-Step Task Execution](#item-tech-news-5) ⭐️ 8.0/10
-6. [Critical AirDrop Vulnerability Linked to TLS Bug](#item-tech-news-6) ⭐️ 7.0/10
-7. [Dutch Court Halts Meta&\#x27;s Smart Glasses Sales Over Privacy Concerns](#item-tech-news-7) ⭐️ 7.0/10
-8. [The App Store and Software Abundance](#item-tech-news-8) ⭐️ 7.0/10
-9. [The IBM Mainframe: Operational Insights and Continued Relevance](#item-tech-news-9) ⭐️ 7.0/10
-10. [BUSE – Block Devices in Userspace Introduced](#item-tech-news-10) ⭐️ 7.0/10
-11. [Neutrino-2: Advancements in AI Reasoning with Low Resource Footprint](#item-tech-news-11) ⭐️ 7.0/10
-12. [CoWTracker2 Introduces State-of-the-Art Sparse Tracking](#item-tech-news-12) ⭐️ 7.0/10
-13. [Microsoft releases Agensh 1.5 for coordinating AI coding agents](#item-tech-news-13) ⭐️ 7.0/10
-14. [Signal President Warns AI Agents Threaten Private Messaging](#item-tech-news-14) ⭐️ 7.0/10
+1. [vllm-project/vllm version 0.36.0 introduces new models and multimodal support](#item-tech-news-1) ⭐️ 8.0/10
+2. [Critical TLS Vulnerability Exposes AirDrop to Exploitation](#item-tech-news-2) ⭐️ 8.0/10
+3. [Nvidia Transitions to Frontier AI Model Company Under Jensen Huang](#item-tech-news-3) ⭐️ 8.0/10
+4. [Backdoor Discovered in Anacron Raises Security Concerns](#item-tech-news-4) ⭐️ 8.0/10
+5. [Neutrino-2: Local Reasoning Model for MacBook Air](#item-tech-news-5) ⭐️ 8.0/10
+6. [ggerganov/llama.cpp Release b13704 Enhances NEON Implementation](#item-tech-news-6) ⭐️ 7.0/10
+7. [Release of ggerganov/llama.cpp version b13688 with GLM-5.4 Support](#item-tech-news-7) ⭐️ 7.0/10
+8. [Opus Removes Full Protein Sequences from Mutation Data, Sparking Community Concerns](#item-tech-news-8) ⭐️ 7.0/10
+9. [Dutch Court Halts Meta&\#x27;s Smart Glasses Sales Over Privacy Concerns](#item-tech-news-9) ⭐️ 7.0/10
+10. [Backdoor Discovered in Anacron Package Versions 2.3-46 to 2.3-53](#item-tech-news-10) ⭐️ 7.0/10
+11. [Hackintosh with AMD RDNA3 GPUs and Metal Driver Developed](#item-tech-news-11) ⭐️ 7.0/10
+12. [Windows 3.1 Source Code Leaked](#item-tech-news-12) ⭐️ 7.0/10
+13. [Key Updates in Ruby 4.1 Released](#item-tech-news-13) ⭐️ 7.0/10
+14. [Ombrine – a web browser written from scratch in Go](#item-tech-news-14) ⭐️ 7.0/10
+15. [New AI Models Developed to Deceive AI Detectors](#item-tech-news-15) ⭐️ 7.0/10
+16. [Google Deepmind&\#x27;s MultiVerse Benchmark Reveals AI Limitations](#item-tech-news-16) ⭐️ 7.0/10
+17. [Google&\#x27;s Gemini Helium AI Model Enhances Cyber Defense](#item-tech-news-17) ⭐️ 7.0/10
+18. [OpenAI Introduces Stereo Sound Generation in ChatGPT and Codex](#item-tech-news-18) ⭐️ 7.0/10
+19. [Elon Musk announces Grok 4.8 beta with new looped model](#item-tech-news-19) ⭐️ 7.0/10
+20. [Epic Games Envisions AI-Driven Game Development for GTA](#item-tech-news-20) ⭐️ 7.0/10
+21. [Tencent Releases Hy4.1 Flash AI Model for Document Analysis](#item-tech-news-21) ⭐️ 7.0/10
 
 ---
 
 ## Technology News
 
 <a id="item-tech-news-1"></a>
-### [Hackintosh with AMD RDNA3 GPUs and Metal Driver Achieved](https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/) ⭐️ 8.0/10
+### [vllm-project/vllm version 0.36.0 introduces new models and multimodal support](https://github.com/vllm-project/vllm/releases/tag/v0.36.0) ⭐️ 8.0/10
 
-A Hackintosh has been successfully created using AMD RDNA3 GPUs along with a Metal driver, marking a significant development for enthusiasts of alternative computing setups. This achievement has generated considerable interest and technical discussion within the community, highlighting the potential for enhanced graphics performance in non-Apple hardware configurations.
+The vllm-project has released version 0.36.0, which includes significant enhancements such as new models and multimodal support. Key features include the introduction of Qwen4 MoE, Amazon-FMR Ergo, and Molmo3 multimodal capabilities, along with performance improvements for NVIDIA and AMD platforms. This release is available for various platforms including CUDA, ROCm, and XPU.
 
-hackernews · trollied · Dec 24, 15:42 · [Discussion](https://news.ycombinator.com/item?id=51039008)
+github · khluu · Dec 25, 10:21
 
-**「Hackintosh and AMD GPU Integration」** The Hackintosh community has historically focused on running macOS on non-Apple hardware, often using Intel processors. However, with Apple&\#x27;s transition to ARM architecture and the discontinuation of Intel support, many believed that creating Hackintosh systems would become increasingly difficult. The recent development of a Metal driver for AMD RDNA3 GPUs marks a significant step in enabling these systems to leverage modern graphics capabilities on ARM-based macOS.
+**「Previous Developments」** The vllm-project has been progressively enhancing its capabilities, with earlier versions focusing on foundational improvements in model performance and support for diverse hardware architectures. This latest release builds on those advancements by adding more sophisticated models and features.
 
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/">An Arm Hackintosh with a Metal driver for AMD RDNA 3 GPUs</a></li>
+**「User Benefits」** Users can expect improved performance and expanded functionality in AI applications, particularly those leveraging multimodal capabilities and new model architectures, which may enhance the efficiency and effectiveness of machine learning tasks.
 
-</ul>
-</details>
-
-**Tags**: `#Hackintosh`, `#AMD`, `#Metal`, `#GPU`, `#Community Engagement`
+**Tags**: `#machine learning`, `#AI systems`, `#software engineering`, `#open source`, `#technology updates`
 
 ---
 
 <a id="item-tech-news-2"></a>
-### [Nvidia Transitions to Frontier AI Model Company](https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda) ⭐️ 8.0/10
+### [Critical TLS Vulnerability Exposes AirDrop to Exploitation](https://calif.io/research/airdrop) ⭐️ 8.0/10
 
-Jensen Huang announced that Nvidia will now focus on becoming a frontier AI model company, shifting its strategy towards AI and machine learning. This transition indicates a move towards a subscription model for its hardware, aligning with new market demands for tracking chips. The announcement has generated significant discussion regarding its implications for competition and market dynamics in the tech industry.
+A critical TLS vulnerability affecting AirDrop has been identified, raising significant security concerns for iOS devices. This vulnerability could potentially allow widespread exploitation, impacting a large number of users. The details of the vulnerability suggest that it could be leveraged for malicious purposes, leading to severe consequences for device security.
+
+hackernews · tech234a · Dec 24, 21:42 · [Discussion](https://news.ycombinator.com/item?id=51043148)
+
+**「Background on AirDrop Vulnerability」** The recent discovery of a TLS vulnerability, identified as CVE-2026-114015, has raised significant security concerns regarding AirDrop on iOS devices. This flaw allows attackers to exploit the AirDrop feature, potentially compromising devices even when set to &\#x27;Contacts Only&\#x27; mode. Apple addressed this vulnerability in a patch released shortly before the current report.
+
+**「Potential Consequences for Users」** If exploited, this vulnerability could enable a rapid spread of malware across iOS devices, particularly in crowded locations, leading to a significant security crisis. Users may need to take immediate precautions to secure their devices against potential attacks.
+
+**「Community Concerns」** Community members expressed alarm over the potential for a rapid spread of infections, particularly in high-traffic areas. There were discussions about the implications of the vulnerability in conjunction with other exploits, highlighting the need for improved security measures.
+
+<details><summary>References</summary>
+<ul>
+<li>Apple AirDrop zero-click attacks can compromise fully patched iPhones</li>
+<li>AirDrop TLS bug enables zero-click iPhone compromise, even in Contacts Only mode | LavX News</li>
+<li>Apple fixes CVE-2026-114015 linked to 0-click AirDrop chain on iOS 27.3 — The Factum</li>
+
+</ul>
+</details>
+
+**Tags**: `#security`, `#iOS`, `#vulnerability`, `#AirDrop`, `#community discussion`
+
+---
+
+<a id="item-tech-news-3"></a>
+### [Nvidia Transitions to Frontier AI Model Company Under Jensen Huang](https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda) ⭐️ 8.0/10
+
+Nvidia, under CEO Jensen Huang, has announced a strategic transition to become a frontier AI model company, emphasizing a shift towards a hardware-as-a-service model. This change indicates a focus on renting out AI capabilities rather than traditional sales, potentially reshaping the competitive landscape in the AI industry.
 
 hackernews · theanonymousone · Dec 24, 11:33 · [Discussion](https://news.ycombinator.com/item?id=51036170)
 
-**「Nvidia&\#x27;s Shift to AI Models」** Nvidia&\#x27;s announcement marks a strategic pivot towards becoming a leading provider of frontier AI models, expanding its existing capabilities in physical AI, robotics, and biology to include language models. This shift aligns with industry trends where companies like OpenAI and Anthropic are also developing their own AI chips, indicating a competitive landscape in AI hardware and software.
+**「Nvidia&\#x27;s Strategic Shift」** Nvidia&\#x27;s transition to becoming a frontier AI model company, as announced by Jensen Huang, signifies a strategic pivot towards developing advanced AI capabilities, particularly in language processing and robotics. This move aligns with the growing trend of companies seeking to integrate AI more deeply into their operations and products, reflecting a competitive response to emerging players in the AI landscape.
 
-**「Implications for Competition」** Nvidia&\#x27;s shift may lead to increased competition with existing customers like OpenAI and Anthropic, raising concerns about potential conflicts of interest and market dynamics. This could affect how these companies approach their own hardware development strategies.
+**「Market Competition Implications」** This shift may lead to increased competition for existing AI companies like OpenAI and Anthropic, as Nvidia positions itself not just as a hardware provider but also as a direct competitor in the AI model space.
 
-**「Community Reactions」** Community members expressed mixed feelings about Nvidia&\#x27;s new direction, with some praising the potential for increased competition in AI, while others raised concerns about Nvidia competing with its own customers, reminiscent of past industry dynamics.
+**「Diverse Perspectives on Nvidia&\#x27;s Move」** Community comments reflect mixed feelings about Nvidia&\#x27;s transition; some express optimism about increased competition in the AI space, while others caution that Nvidia&\#x27;s move could jeopardize relationships with existing customers, reminiscent of past industry dynamics.
 
 <details><summary>References</summary>
 <ul>
@@ -69,269 +97,358 @@ hackernews · theanonymousone · Dec 24, 11:33 · [Discussion](https://news.ycom
 </ul>
 </details>
 
-**Tags**: `#Nvidia`, `#AI`, `#machine learning`, `#technology industry`, `#hardware`
-
----
-
-<a id="item-tech-news-3"></a>
-### [Backdoor Discovered in Anacron Package Affecting Linux Distributions](https://www.openwall.com/lists/oss-security/2026/12/24/12) ⭐️ 8.0/10
-
-A backdoor has been identified in the anacron package, specifically affecting versions 2.3-46 through 2.3-53. This vulnerability raises significant security concerns for users of certain Linux distributions, including Ubuntu 26.10 and Kali Linux, which have shipped the affected versions. Users of Debian stable releases are not impacted, as they utilize an older version \(2.3-43\).
-
-hackernews · amlweems · Dec 24, 19:48 · [Discussion](https://news.ycombinator.com/item?id=51041924)
-
-**「Background on Anacron Vulnerability」** The backdoor discovered in the anacron package affects versions 2.3-46 through 2.3-53, allowing an attacker to execute a 4KB payload as root. This vulnerability was introduced through a commit in Debian, raising significant security concerns for users of affected distributions like Ubuntu 26.10 and Kali Linux, which shipped the compromised package.
-
-**「User Security Risks」** The presence of a backdoor in the anacron package poses a serious risk for users of affected distributions, potentially allowing unauthorized access or privilege escalation. Users are advised to verify their anacron version and take necessary precautions to mitigate security risks.
-
-**「Community Reactions」** Community members have expressed concerns about the merging of significant changes to an established package without adequate scrutiny, questioning the motivations behind the backdoor&\#x27;s introduction. Some users are analyzing the implications of the backdoor and its potential targets.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.openwall.com/lists/oss-security/2026/12/24/12">oss-security - backdoor in upstream anacron since Dec 2025</a></li>
-<li><a href="https://daily.dev/posts/backdoor-in-upstream-anacron-since-dec-2025-44mt7g3ph">backdoor in upstream anacron since Dec 2025 - daily.dev</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#security`, `#Linux`, `#open source`, `#vulnerability`, `#community discussion`
+**Tags**: `#Nvidia`, `#AI`, `#hardware as a service`, `#market strategy`, `#competition`
 
 ---
 
 <a id="item-tech-news-4"></a>
-### [New Diagnostic Technology Identifies Four Diseases in One Hour with Minimal Blood Sample](https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/) ⭐️ 8.0/10
+### [Backdoor Discovered in Anacron Raises Security Concerns](https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/) ⭐️ 8.0/10
 
-A new diagnostic technology claims to diagnose four deadly diseases within an hour using only a small blood sample. This method utilizes micron-sized &\#x27;Janus&\#x27; beads to detect disease markers, potentially transforming healthcare diagnostics by providing rapid results with minimal invasiveness.
+A backdoor has been discovered in Anacron, raising significant concerns about security and trust in open-source software. This incident has prompted discussions among developers and security professionals regarding the implications for software integrity and the need for improved security practices in the open-source community.
 
-hackernews · giuliomagnifico · Dec 24, 10:20 · [Discussion](https://news.ycombinator.com/item?id=51035653)
+hackernews · todsacerdoti · Dec 25, 03:05 · [Discussion](https://news.ycombinator.com/item?id=51045657)
 
-**「Background on Diagnostic Technologies」** Recent advancements in diagnostic technologies have focused on using minimal blood samples to detect multiple diseases simultaneously. For instance, a 2025 study introduced an AI tool capable of diagnosing various infections and autoimmune diseases from a single blood sample, showcasing the potential for scalable and efficient disease detection in clinical settings.
+**「Background on Anacron Backdoor Discovery」** A backdoor was discovered in Anacron, a utility in Debian and Ubuntu systems, which allows unauthorized code execution with root privileges. Google informed Debian&\#x27;s security team about this vulnerability on December 23, 2026, and the details were made public the following day. This incident raises significant concerns regarding the security and trustworthiness of open-source software.
 
-**「Impact on Healthcare Diagnostics」** If validated and widely adopted, this technology could significantly enhance early detection of serious diseases, improving patient outcomes and potentially reducing healthcare costs associated with late-stage disease treatment.
+**「Consequences for Open-Source Trust」** The discovery of the backdoor in Anacron may lead to decreased trust in open-source projects, prompting users and developers to reconsider their reliance on such software without enhanced security measures.
 
-**「Community Reactions and Concerns」** Community members expressed both excitement and skepticism about the technology, with some comparing it to the controversial Theranos project, while others questioned the scalability of the method beyond the initial four diseases.
+**「Community Reactions」** Community members are actively discussing the implications of the backdoor, with some expressing concerns about the effectiveness of traditional open-source security practices in light of this incident.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.medscape.com/viewarticle/ai-tool-diagnoses-multiple-diseases-one-blood-sample-2025a10005nu">AI Tool Diagnoses Multiple Diseases From One Blood Sample Ensemble-Based Multi-Disease Detection from Blood Samples ... AI Tool Diagnoses Multiple Diseases From One Blood Sample AI Diagnoses Multiple Diseases From a Single Blood Sample Disease Detection and Diagnostics: Multidisciplinary ... AI tool diagnoses diabetes, HIV and COVID from a blood sample PCR-based diagnostics for infectious diseases: uses ...</a></li>
+<li>Google Uncovers Year-Old Backdoor in Debian&#x27;s Anacron That Executes Hidden Payloads as Root</li>
 
 </ul>
 </details>
 
-**Tags**: `#diagnostics`, `#healthcare`, `#technology`, `#innovation`
+**Tags**: `#security`, `#open source`, `#software engineering`, `#community discussion`
 
 ---
 
 <a id="item-tech-news-5"></a>
-### [Yandex Launches GLM 5.4 for Autonomous Multi-Step Task Execution](https://www.vedomosti.ru/technologies/industries_and_markets/news/2026/12/24/1423665-ii-modeli-glm-54) ⭐️ 8.0/10
+### [Neutrino-2: Local Reasoning Model for MacBook Air](https://www.fermionresearch.com/research/neutrino-2/) ⭐️ 8.0/10
 
-Yandex B2B Tech has launched GLM 5.4, an AI model that can autonomously execute complex multi-step tasks, enhancing software development capabilities. The model is accessible via Yandex AI Studio and can analyze existing projects, suggest changes, identify errors, and write tests. It is available through API and various development tools, operating on Yandex Cloud servers in Russia, ensuring compliance with local data localization laws.
+Fermion Research has released Neutrino-2, a 26.4-billion-parameter reasoning model that runs locally on MacBook Airs, requiring only 4.8 GB of memory. This model significantly reduces resource requirements compared to its predecessor, Inkling-2-Mini, which needed 19.5 GB, while maintaining high accuracy with an average score of 86.97% on standard tests. Neutrino-2 is available for free for personal, noncommercial use, with specific conditions for businesses.
 
-telegram · gptupdates · Dec 24, 16:15
+telegram · gptupdates · Dec 25, 08:03
 
-**「Background on GLM 5.4」** Yandex B2B Tech&\#x27;s GLM 5.4 is an advanced AI model designed for software development and automation. It allows companies to utilize AI agents that can autonomously perform complex tasks, analyze existing projects, suggest modifications, and write tests, all while being hosted on Yandex Cloud to comply with Russian data localization laws.
+**「Background on Neutrino-2」** The Neutrino-2 model represents a significant advancement in AI technology, allowing powerful reasoning capabilities to be accessible on consumer hardware like the MacBook Air. This contrasts with earlier models that required much more memory and resources.
 
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.computerra.ru/382942/yandex-b2b-tech-otkryvaet-dostup-k-glm-5-4/">Yandex B 2 B Tech открывает доступ к GLM 5 . 4 | Компьютерра</a></li>
+**「Impact on Users」** The ability to run Neutrino-2 locally on a MacBook Air enables developers and researchers to utilize advanced AI reasoning capabilities without needing high-end hardware, thus broadening access to AI tools for personal and small-scale commercial projects.
 
-</ul>
-</details>
-
-**Tags**: `#AI`, `#software engineering`, `#automation`, `#Yandex`, `#GLM 5.4`
+**Tags**: `#Artificial Intelligence`, `#Local AI`, `#Language Models`
 
 ---
 
 <a id="item-tech-news-6"></a>
-### [Critical AirDrop Vulnerability Linked to TLS Bug](https://calif.io/research/airdrop) ⭐️ 7.0/10
+### [ggerganov/llama.cpp Release b13704 Enhances NEON Implementation](https://github.com/ggml-org/llama.cpp/releases/tag/b13704) ⭐️ 7.0/10
 
-A critical security vulnerability affecting AirDrop has been identified, stemming from a bug in the TLS protocol. This issue raises significant concerns regarding iOS security and has sparked extensive community discussion about its implications. The vulnerability allows for a full 0-click exploit, which could potentially compromise user data without any interaction.
+The ggerganov/llama.cpp project has released version b13704, which significantly improves the NEON implementation for better accuracy and performance consistency. This update addresses discrepancies in results between different compilers by using explicit fused multiply-add operations, ensuring that NEON outputs match those of the SVE path across both GCC and Clang compilers.
 
-hackernews · tech234a · Dec 24, 21:42 · [Discussion](https://news.ycombinator.com/item?id=51043148)
+github · github-actions\[bot\] · Dec 24, 20:27
 
-**「Background on AirDrop Vulnerability」** The reported vulnerability in AirDrop is linked to a TLS bug identified as CVE-2026-114015, which was recently patched in iOS 27.3. This bug allowed for a 0-click exploit, enabling attackers to take control of devices without user interaction, raising significant concerns about the security of iOS systems.
+**「Background Information」** The NEON implementation in llama.cpp is crucial for optimizing performance in machine learning applications. Previous versions had inconsistencies in results due to differences in how compilers handled floating-point operations, which this release aims to rectify.
 
-<details><summary>References</summary>
-<ul>
-<li><a href="https://calif.io/research/airdrop">AirDrop Me If You Can - calif.io</a></li>
-<li><a href="https://www.startuphub.ai/ai-news/artificial-intelligence/2026/calif-builds-a-0-click-airdrop-chain-on-ios-27-3">Calif builds a 0-click AirDrop chain on iOS 27.3 - startuphub.ai</a></li>
+**「User Impact」** Developers using the updated version can expect improved performance and accuracy in their machine learning applications, particularly when compiling with either GCC or Clang, as the results will now be consistent across both compilers.
 
-</ul>
-</details>
-
-**Tags**: `#security`, `#iOS`, `#AirDrop`, `#vulnerability`, `#TLS`
+**Tags**: `#machine learning`, `#performance optimization`, `#software engineering`
 
 ---
 
 <a id="item-tech-news-7"></a>
-### [Dutch Court Halts Meta&\#x27;s Smart Glasses Sales Over Privacy Concerns](https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/) ⭐️ 7.0/10
+### [Release of ggerganov/llama.cpp version b13688 with GLM-5.4 Support](https://github.com/ggml-org/llama.cpp/releases/tag/b13688) ⭐️ 7.0/10
 
-A Dutch court has ordered Meta to cease sales of its smart glasses in the Netherlands due to privacy concerns associated with wearable technology. This ruling emphasizes the legal implications of consumer privacy in the context of devices that can record and capture images without explicit consent.
+The release of ggerganov/llama.cpp version b13688 introduces significant updates, including support for GLM-5.4 text and optimizations for GPU usage. These enhancements are particularly relevant for developers working on machine learning models and AI systems, improving performance and efficiency in processing tasks.
 
-hackernews · jacquesm · Dec 24, 11:23 · [Discussion](https://news.ycombinator.com/item?id=51036098)
+github · github-actions\[bot\] · Dec 24, 13:02
 
-**「Court Ruling on Privacy」** A Dutch court has ruled against Meta&\#x27;s smart glasses, citing concerns that the devices can record individuals without their consent, thereby infringing on privacy rights. This ruling highlights ongoing legal challenges surrounding wearable technology and privacy issues, particularly as smart glasses become more integrated into daily life.
+**「Background Information」** This release builds on previous versions of llama.cpp, which have focused on enhancing capabilities for machine learning applications. The addition of GLM-5.4 text support indicates a continued effort to improve the library&\#x27;s functionality for handling complex text processing tasks.
 
-**「Consequences for Meta and Consumers」** This ruling may significantly impact Meta&\#x27;s market strategy in Europe, as it raises questions about the legality of similar wearable technologies and their compliance with privacy laws, potentially leading to stricter regulations on consumer electronics.
+**「User Impact」** Developers utilizing llama.cpp will benefit from improved text processing capabilities and optimized GPU performance, which may lead to faster model training and inference times. This update could necessitate adjustments in existing projects to leverage the new features effectively.
 
-**「Community Reactions」** Some commenters argue that the ruling sets an unreasonable privacy expectation, questioning why stores filming for security aren&\#x27;t similarly restricted. Others highlight the implications of normalizing the perception of being filmed in public spaces.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://edition.cnn.com/2026/12/24/europe/dutch-court-meta-smart-glasses-intl">Dutch court orders Meta to stop selling smart glasses over privacy ...</a></li>
-<li><a href="https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns">Dutch court bans sale of Meta smart glasses over personal privacy ...</a></li>
-<li><a href="https://www.bloomberg.com/news/articles/2026-12-24/meta-smart-glasses-banned-in-netherlands-over-privacy-concerns-my1k4dgu">Meta Smart Glasses Banned in Netherlands on Privacy ... - Bloomberg</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#privacy`, `#smart glasses`, `#legal ruling`, `#Meta`, `#technology`
+**Tags**: `#machine learning`, `#AI`, `#software engineering`, `#GPU optimization`
 
 ---
 
 <a id="item-tech-news-8"></a>
-### [The App Store and Software Abundance](https://www.manton.org/2026/12/24/the-app-store-and-the.html) ⭐️ 7.0/10
+### [Opus Removes Full Protein Sequences from Mutation Data, Sparking Community Concerns](https://twitter.com/wufang40615703/status/2136311263143874671) ⭐️ 7.0/10
 
-The article discusses the implications of software abundance in the App Store, emphasizing a potential shift towards web-based applications and the challenges this poses for developers and platform providers. It highlights that the oversupply of software has been a long-standing issue, which is now exacerbated by the rise of web technologies and Progressive Web Apps \(PWAs\).
+Opus has removed full protein sequences from its mutation SFT data, raising significant concerns about data integrity and trust in AI systems. This change has prompted a heated community debate regarding the accountability of AI tools and their impact on users relying on accurate data for modeling.
 
-hackernews · ingve · Dec 24, 17:56 · [Discussion](https://news.ycombinator.com/item?id=51040683)
+hackernews · pr337h4m · Dec 25, 05:34 · [Discussion](https://news.ycombinator.com/item?id=51046440)
 
-**「Context on App Store Dynamics」** The article discusses the implications of software abundance in the App Store, which has been a topic of concern as Apple has defended its 30% revenue cut in various legal contexts. The App Store ecosystem has seen significant growth, reaching $1.4 trillion in developer billings and sales in 2025, indicating a robust market despite ongoing debates about its sustainability and fairness.
+**「Background on Opus&\#x27;s Data Handling」** Recent reports indicate that Anthropic&\#x27;s Claude Opus has removed full protein sequences from its mutation fine-tuning data, specifically from the Proteo-R2 dataset. This action was allegedly taken without prior notice, raising concerns about data integrity and the implications for users relying on this information for AI model training.
 
-**「Impact on Developers and Distribution Models」** The oversupply of apps may lead to a significant decline in the commercial viability of traditional app distribution models, affecting both third-party developers and platform providers like Apple. As web technologies mature, developers might increasingly opt for web-based solutions, potentially reducing reliance on app stores and their associated revenue cuts.
+**「User Impact」** The removal of full protein sequences has led some users to cancel their subscriptions to Opus, citing concerns over the reliability of the platform and the potential risks associated with using compromised data in their projects.
 
-**「Community Perspectives on App Store Challenges」** Community members express concerns that the App Store model is becoming outdated in the face of evolving technology, with some predicting a shift towards web applications that bypass traditional app store fees. Discussions highlight the need for developers to adapt to these changes to remain competitive.
+**「Community Reactions」** Users have expressed strong dissatisfaction, with some stating they no longer trust Opus for critical tasks and are considering alternatives. Concerns about the legal implications of such behavior by AI companies have also been raised, indicating a broader unease about accountability in AI development.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.manton.org/2026/12/24/the-app-store-and-the.html">Manton Reece - The App Store and the end of software scarcity</a></li>
-<li><a href="https://www.apple.com/newsroom/2026/06/app-store-ecosystem-reaches-1-point-4-trillion-usd-as-developers-thrive-globally/">App Store ecosystem reaches record $1.4 trillion as ...</a></li>
+<li>Researcher says Claude Opus silently cut protein sequences from training data - Startup Fortune</li>
+<li>Claude Opus reportedly removed full protein sequences from mutation fine-tuning data — The Factum</li>
 
 </ul>
 </details>
 
-**Tags**: `#App Store`, `#software distribution`, `#web technologies`, `#PWA`, `#technology industry`
+**Tags**: `#AI ethics`, `#data integrity`, `#software engineering`, `#community debate`
 
 ---
 
 <a id="item-tech-news-9"></a>
-### [The IBM Mainframe: Operational Insights and Continued Relevance](https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/) ⭐️ 7.0/10
+### [Dutch Court Halts Meta&\#x27;s Smart Glasses Sales Over Privacy Concerns](https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/) ⭐️ 7.0/10
 
-The article discusses the operational intricacies of IBM mainframes and their ongoing importance, especially in the financial sector. It highlights how these systems maintain reliability and performance, even under challenging conditions, which contributes to their sustained use in critical applications.
+A Dutch court has ordered Meta to cease sales of its smart glasses due to privacy concerns related to surveillance technology. This ruling emphasizes the legal implications of using such devices in public spaces, affecting both consumers and the company&\#x27;s operations in the Netherlands.
 
-hackernews · abixb · Dec 24, 03:58 · [Discussion](https://news.ycombinator.com/item?id=51032936)
+hackernews · jacquesm · Dec 24, 11:23 · [Discussion](https://news.ycombinator.com/item?id=51036098)
 
-**「IBM Mainframes in Financial Services」** IBM mainframes have been integral to the financial services industry for over five decades, providing essential processing power and reliability. They are used by 85 of the top 100 banks to manage critical workloads, underscoring their importance in handling the core aspects of the global economic system.
-
-**「Impact on Technology Adoption」** The continued reliance on IBM mainframes in banking and finance underscores their reliability, prompting discussions about their potential applications in other fields, such as scientific computing, where similar reliability might be beneficial.
-
-**「Community Perspectives」** Community members expressed varied opinions on the relevance of mainframes, with some noting their reliability advantages in banking while questioning their use in other sectors. Others highlighted the parallels between mainframe technology and modern cloud computing solutions.
+**「Court Ruling Context」** The Dutch court&\#x27;s decision to halt sales of Meta&\#x27;s smart glasses stems from concerns that the devices could infringe on personal privacy rights. This ruling highlights ongoing debates about the implications of surveillance technology in public spaces, particularly regarding the balance between innovation and individual privacy.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.ibm.com/downloads/cas/WZVPAYWL">THE FUTURE OF THE MAINFRAME IN FINANCIAL SERVICES - IBM</a></li>
-<li><a href="https://www.capgemini.com/insights/research-library/mainframe-modernization-patterns-for-financial-services/">Mainframe Modernization in Financial Services | Capgemini</a></li>
+<li><a href="https://www.cnbc.com/2026/12/24/dutch-court-meta-halt-sales-smart-glasses-netherlands.html">Dutch court orders Meta to halt sales of smart glasses in ...</a></li>
+<li><a href="https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns">Dutch court bans sale of Meta smart glasses over personal ...</a></li>
+<li><a href="https://www.yahoo.com/news/world/articles/court-bans-sale-meta-smart-173637274.html?fr=sycsrp_catchall">Court bans sale of Meta smart glasses in the Netherlands over ...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#IBM`, `#mainframe`, `#technology`, `#banking`, `#reliability`
+**Tags**: `#privacy`, `#smart glasses`, `#legal issues`, `#Meta`, `#technology industry`
 
 ---
 
 <a id="item-tech-news-10"></a>
-### [BUSE – Block Devices in Userspace Introduced](https://github.com/guilt/buse) ⭐️ 7.0/10
+### [Backdoor Discovered in Anacron Package Versions 2.3-46 to 2.3-53](https://www.openwall.com/lists/oss-security/2026/12/24/12) ⭐️ 7.0/10
 
-BUSE \(Block Devices in Userspace\) has been introduced as a method for creating block devices in userspace, which has generated significant interest within the community. This tool allows developers to manage block devices more flexibly and efficiently, potentially simplifying storage management tasks.
+A backdoor has been identified in specific versions of the anacron package, specifically versions 2.3-46 through 2.3-53. This vulnerability poses a security risk for users of certain Linux distributions, including Ubuntu 26.10 and Kali Linux, which shipped the affected package. Users of Debian stable releases are not affected as they use an older version \(2.3-43\).
 
-hackernews · vkaku · Dec 24, 13:12 · [Discussion](https://news.ycombinator.com/item?id=51037202)
+hackernews · amlweems · Dec 24, 19:48 · [Discussion](https://news.ycombinator.com/item?id=51041924)
 
-**「Understanding Block Devices」** Block devices are storage devices that read and write data in fixed-size blocks, making them essential for various storage solutions. The ability to manage these devices in userspace can enhance flexibility and ease of use compared to traditional kernel-level management.
+**「Background on Anacron Vulnerability」** Anacron is a Linux utility that runs commands at specified intervals, similar to cron, but designed to handle systems that may not be running continuously. The recent discovery of a backdoor in specific versions of anacron raises significant security concerns, particularly as it affects users of certain distributions like Ubuntu and Kali Linux, which have shipped the compromised versions.
 
-**「Practical Applications and Community Interest」** The introduction of BUSE has sparked discussions about its practical applications, such as creating block devices from RAM for testing filesystems without risking system stability. Users are excited about its potential to simplify complex storage tasks.
+**「User Security Risk」** Users of Ubuntu 26.10 and Kali Linux who have installed the affected versions of anacron may be at risk of exploitation due to the backdoor, necessitating immediate updates or mitigations to secure their systems.
 
-**「Community Engagement and Use Cases」** Community members have expressed enthusiasm for BUSE, highlighting its potential to simplify storage management and facilitate experimentation with filesystems. Users have shared specific use cases, such as solving Docker volume issues and creating easily manageable block devices.
+**「Technical Concerns Raised」** Community members have expressed concerns about the merging of significant changes to an established package without adequate scrutiny, questioning the package management practices that allowed this backdoor to be introduced.
 
-**Tags**: `#block devices`, `#userspace`, `#storage`, `#Hacker News`, `#software engineering`
+**Tags**: `#security`, `#Linux`, `#open source`, `#anacron`, `#vulnerability`
 
 ---
 
 <a id="item-tech-news-11"></a>
-### [Neutrino-2: Advancements in AI Reasoning with Low Resource Footprint](https://www.fermionresearch.com/research/neutrino-2/) ⭐️ 7.0/10
+### [Hackintosh with AMD RDNA3 GPUs and Metal Driver Developed](https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/) ⭐️ 7.0/10
 
-Neutrino-2 introduces significant advancements in AI reasoning capabilities while maintaining a low resource footprint of 4.8 GB. This model has generated considerable interest among software engineers and AI practitioners, who are discussing its potential applications and efficiency compared to existing models.
+A Hackintosh system has been successfully developed using AMD RDNA3 GPUs with a Metal driver, which has generated significant interest within the community. This achievement highlights the integration of AMD&\#x27;s graphics technology into a macOS environment, expanding the possibilities for Hackintosh enthusiasts.
 
-hackernews · thrtythreeforty · Dec 24, 06:01 · [Discussion](https://news.ycombinator.com/item?id=51033885)
+hackernews · trollied · Dec 24, 15:42 · [Discussion](https://news.ycombinator.com/item?id=51039008)
 
-**「Neutrino-2 Overview」** Neutrino-2 is an AI model that compresses a 26.4 billion parameter reasoning model down to 4.8 GB while maintaining 98.8% accuracy compared to the original. It operates efficiently on devices with limited resources, such as a fanless 16 GB MacBook Air, achieving over 100 tokens per second and supporting a context length of 131K tokens.
+**「Development of Metal Driver for AMD GPUs」** The article discusses the creation of a Hackintosh system that utilizes a Metal driver specifically for AMD RDNA3 GPUs. This development is significant as it allows macOS on Arm to leverage the capabilities of discrete AMD GPUs, which was previously limited. The driver, named Windfall, aims to enhance compatibility and performance for users seeking to run macOS on non-Apple hardware.
 
-**「Impact on AI Practitioners」** The low resource requirements of Neutrino-2 may enable more widespread adoption of advanced AI reasoning capabilities, allowing developers to integrate sophisticated AI into applications without needing extensive hardware resources.
+**「Community Engagement and Interest」** The development of this Hackintosh system is likely to inspire further experimentation and innovation among users interested in combining AMD hardware with macOS, potentially leading to more community-driven projects and enhancements in driver support.
 
-**「Community Reactions」** Community members are expressing excitement about the potential for local AI models to become more accessible, with some noting concerns about the proprietary nature of Neutrino-2&\#x27;s technology compared to open-source alternatives.
+**「Community Reactions and Experiences」** Community members expressed excitement about the achievement, sharing personal experiences with Hackintosh systems and discussing the complexities of Metal driver development. Comments reflect a nostalgic appreciation for the Hackintosh community and its contributions to software engineering.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.fermionresearch.com/research/neutrino-2/">Neutrino-2: Frontier 26B Reasoning in 4.8 GB · Fermion Research</a></li>
+<li>An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs - Jeff Geerling</li>
+<li>126 cores and AMD RDNA3 Metal driver push Arm Hackintosh past M4 Pro | LavX News</li>
 
 </ul>
 </details>
 
-**Tags**: `#AI`, `#Machine Learning`, `#Software Engineering`, `#Open Source`
+**Tags**: `#Hackintosh`, `#AMD`, `#Metal`, `#GPU`, `#Community Engagement`
 
 ---
 
 <a id="item-tech-news-12"></a>
-### [CoWTracker2 Introduces State-of-the-Art Sparse Tracking](https://www.linkedin.com/posts/visionarynet_meta-activity-7541770941853323264-d3Pw) ⭐️ 7.0/10
+### [Windows 3.1 Source Code Leaked](https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code) ⭐️ 7.0/10
 
-CoWTracker2, developed by VGG and Meta, introduces a new state-of-the-art approach to sparse tracking by utilizing warping techniques. This advancement is particularly significant for the AI and machine learning communities, as it promises impressive results in computer vision applications. The project is available under the FAIR NCR license.
+The source code for Windows 3.1 has been leaked, now available on Archive.org. This leak provides a unique opportunity to explore the historical significance and engineering insights of early operating systems, particularly for software engineers and historians interested in the evolution of operating systems.
 
-telegram · gptupdates · Dec 24, 17:18
+hackernews · khangaroo · Dec 25, 04:43 · [Discussion](https://news.ycombinator.com/item?id=51046210)
 
-**「Introduction to CoWTracker2」** CoWTracker2 is a new approach to sparse tracking developed by VGG and Meta, which enhances tracking capabilities by utilizing warping techniques. This method aims to restore local context that is typically lost in sparse tracking by co-tracking support points around the queries, thereby improving the accuracy of motion predictions.
+**「Historical Context of Windows 3.1」** Windows 3.1, released in 1992, was a significant advancement in graphical user interfaces and marked a pivotal moment in the evolution of personal computing. It built upon earlier versions of Windows and was notable for its improved multitasking capabilities and support for multimedia, which contributed to its widespread adoption in the 1990s.
 
-<details><summary>References</summary>
-<ul>
-<li><a href="https://arxiv.org/abs/2612.37752">CoWTracker2: Motion-Aware Sparse Point Tracking by Warping</a></li>
-<li><a href="https://github.com/facebookresearch/cowtracker2">GitHub - facebookresearch/cowtracker2: CoWTracker2 Motion ...</a></li>
+**「Historical Insights」** The leak allows developers and historians to analyze the architecture and design decisions of Windows 3.1, potentially influencing modern software development practices and understanding of legacy systems.
 
-</ul>
-</details>
+**「Community Reactions」** Community members expressed excitement about the historical context of the leak, reminiscing about the competitive landscape of the 90s and the engineering challenges of that era. Some users also noted the potential for learning from the source code, comparing it to other historical software.
 
-**Tags**: `#computer vision`, `#AI`, `#machine learning`, `#sparse tracking`, `#state-of-the-art`
+**Tags**: `#Windows 3.1`, `#source code`, `#software engineering`, `#operating systems`, `#historical significance`
 
 ---
 
 <a id="item-tech-news-13"></a>
-### [Microsoft releases Agensh 1.5 for coordinating AI coding agents](https://agens-harness.github.io/project/v1-5/) ⭐️ 7.0/10
+### [Key Updates in Ruby 4.1 Released](https://nithinbekal.com/posts/ruby-4-1/) ⭐️ 7.0/10
 
-Microsoft Research has launched Agensh 1.5, a system that enables coordination among up to 16 AI coding agents for software rebuild tasks without a lead agent. In tests, teams of 16 agents achieved an average score of 53.1% at a cost of $670 per task, outperforming a single agent&\#x27;s score of 45.8% at $590. The new system allows agents to leave upon task completion and suggest improvements to peers&\#x27; code.
+Ruby 4.1 introduces significant updates, including enhanced memory efficiency and performance tuning in ActiveRecord. These improvements are aimed at optimizing the language&\#x27;s performance and usability for developers. The release has sparked discussions within the community regarding the future direction and relevance of Ruby in the evolving programming landscape.
 
-telegram · gptupdates · Dec 24, 18:03
+hackernews · nithinbekal · Dec 25, 02:58 · [Discussion](https://news.ycombinator.com/item?id=51045612)
 
-**「Background on Agensh Development」** Agensh is part of Microsoft Research&\#x27;s ongoing efforts to enhance AI capabilities in software development. Previous versions focused on individual agent performance, but Agensh 1.5 emphasizes collaborative efforts among multiple agents to improve efficiency in coding tasks.
+**「Ruby 4.1 Release Context」** Ruby 4.1 is the latest version of the Ruby programming language, following Ruby 4.0.0, which was released earlier. The new version introduces several enhancements, including memory efficiency improvements and performance tuning in ActiveRecord, which are significant for developers using Ruby for software engineering tasks.
 
-**「Impact on Software Development」** The introduction of Agensh 1.5 could lead to more efficient software development processes by leveraging multiple AI agents, potentially reducing costs and improving output quality for teams that adopt this technology.
+**「Impact on Developers」** The updates in Ruby 4.1 may lead to improved application performance and resource management for developers, particularly those using ActiveRecord. However, concerns about the language&\#x27;s identity and relevance in the age of AI suggest that developers may need to adapt their approaches to maintain efficiency.
 
-**Tags**: `#Artificial Intelligence`, `#Coding Agents`, `#Microsoft Research`
-
----
-
-<a id="item-tech-news-14"></a>
-### [Signal President Warns AI Agents Threaten Private Messaging](https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption) ⭐️ 7.0/10
-
-Meredith Whittaker, president of Signal, has warned that AI agents could jeopardize private messaging within the next two years due to their requirement for access to device data, including encrypted chats. She emphasized that no messaging app can ensure privacy if operating systems allow such access, suggesting that Signal&\#x27;s ability to maintain robust privacy is at risk.
-
-telegram · gptupdates · Dec 24, 23:33
-
-**「Context on AI and Privacy Concerns」** Meredith Whittaker, president of the Signal Foundation, has previously highlighted the challenges posed by AI agents to privacy in messaging apps. In a November 2026 report, she noted that Signal is implementing features to block screenshots and prevent AI agents from accessing sensitive information, indicating ongoing concerns about the intersection of AI technology and user privacy.
+**「Community Perspectives」** Community members express mixed feelings about Ruby&\#x27;s evolution, with some praising the updates while others worry that the language is losing its original purpose and identity. Discussions highlight the tension between maintaining Ruby&\#x27;s human-centric design and adapting to modern programming needs.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.fastcompany.com/91646370/signal-blocks-screenshots-ai-agents-hostile-privacy-meredith-whittaker">Signal blocks screenshots; AI agents &#x27;hostile to privacy ...</a></li>
+<li><a href="https://www.ruby-lang.org/en/news/2026/12/08/ruby-4-1-0-preview2-released/">Ruby 4.1.0-preview2 Released | Ruby - Ruby Programming Language</a></li>
+<li><a href="https://docs.ruby-lang.org/en/master/NEWS_md.html">NEWS - Documentation for Ruby 4.1</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#AI`, `#privacy`, `#cybersecurity`, `#messaging`, `#technology`
+**Tags**: `#Ruby`, `#Software Engineering`, `#Programming Languages`, `#AI Impact`
+
+---
+
+<a id="item-tech-news-14"></a>
+### [Ombrine – a web browser written from scratch in Go](https://github.com/ombrine/ombrine) ⭐️ 7.0/10
+
+Ombrine is a newly developed web browser created entirely in Go, which has garnered attention for its ambitious features and potential performance advantages. The project is open source and aims to appeal to developers interested in performance and cross-compilation capabilities.
+
+hackernews · cde · Dec 24, 22:37 · [Discussion](https://news.ycombinator.com/item?id=51043687)
+
+**「Understanding Ombrine&\#x27;s Development」** The development of Ombrine represents a growing trend in creating web browsers using modern programming languages like Go, which is known for its efficiency and ease of cross-compilation. This approach contrasts with traditional browsers typically built using languages like C++ or Rust.
+
+**「Potential Performance Concerns」** Users have reported significant memory usage when testing Ombrine, with one instance showing 2 GB of RAM usage while playing a video on YouTube. This raises questions about the browser&\#x27;s efficiency compared to established browsers.
+
+**「Community Reactions to Ombrine」** Community members have expressed both excitement and skepticism about Ombrine. While some praise its ambitious features and potential for performance improvements, others raise concerns about the trustworthiness of the project and its memory usage compared to traditional browsers.
+
+**Tags**: `#web browser`, `#Go`, `#open source`, `#software engineering`, `#community discussion`
+
+---
+
+<a id="item-tech-news-15"></a>
+### [New AI Models Developed to Deceive AI Detectors](https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/) ⭐️ 7.0/10
+
+Slashy Labs and EcoGPT have introduced three new AI models aimed at manipulating AI-generated text. Two of these models are designed to rewrite AI-generated content to make it appear human-like, while the third model focuses on detecting such alterations. However, the success rates of these models have not been independently verified, raising concerns about their effectiveness and implications for content authenticity.
+
+rss · The Decoder · Dec 25, 09:20
+
+**「Development of AI Text Models」** Slashy Labs and EcoGPT have introduced new language models aimed at altering AI-generated text to make it appear human-written. This development includes EcoHuman-1, which rewrites text, and EcoSlop-9B, a detector for identifying such alterations. The models are part of an ongoing effort to address the challenges of content authenticity in the AI writing landscape.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/">New text models aim to fool AI detectors into thinking a ...</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#AI`, `#text generation`, `#machine learning`, `#technology ethics`
+
+---
+
+<a id="item-tech-news-16"></a>
+### [Google Deepmind&\#x27;s MultiVerse Benchmark Reveals AI Limitations](https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/) ⭐️ 7.0/10
+
+Google Deepmind&\#x27;s new MultiVerse benchmark evaluates 12 AI models on everyday tasks, including Gmail and Slack, revealing that even the leading model, GPT-6 Astra, only achieves a success rate of about 70%. This indicates that nearly 30% of task attempts fail, primarily because the AI agents do not ask users for missing information. The benchmark underscores the need for further advancements in AI capabilities.
+
+rss · The Decoder · Dec 25, 08:00
+
+**「DeepMind&\#x27;s MultiVerse Benchmark Overview」** Google DeepMind&\#x27;s MultiVerse benchmark evaluates AI models on their performance in everyday tasks across various applications, including Gmail and Slack. This benchmark tests 12 AI models, revealing that even the top-performing model, GPT-6 Astra, achieves only a 70% success rate, indicating significant room for improvement in AI capabilities.
+
+<details><summary>References</summary>
+<ul>
+<li>AI Agents Hit 70% Ceiling on DeepMind&#x27;s MultiVerse Benchmark — Chip Dispatch</li>
+<li>Google DeepMind releases MultiVerse benchmark for multi-service AI agent tasks</li>
+
+</ul>
+</details>
+
+**Tags**: `#AI`, `#benchmark`, `#Deepmind`, `#machine learning`, `#technology`
+
+---
+
+<a id="item-tech-news-17"></a>
+### [Google&\#x27;s Gemini Helium AI Model Enhances Cyber Defense](https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/) ⭐️ 7.0/10
+
+Google has introduced Gemini Helium for cyber defense, an AI model that coordinates multiple subagents to enhance cybersecurity. It reportedly patches security vulnerabilities nearly as effectively as the larger Neon model on CWE-Bench v2, but at half the cost. Access to this model is currently limited to participants in the Fairwind Program.
+
+rss · The Decoder · Dec 24, 11:46
+
+**「Background on Gemini Helium」** Gemini Helium is part of Google&\#x27;s Gemini AI model series, which aims to enhance efficiency in various tasks, including cybersecurity. Earlier models, such as Gemini Hydrogen, focused on general AI capabilities, while Gemini Helium is specifically designed for high-volume workloads and cost-effective vulnerability patching.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/">Gemini Helium : fast AI for high-volume workloads</a></li>
+<li><a href="https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html">Google launches Gemini Helium AI model that can cut coding costs</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#AI`, `#cybersecurity`, `#Google`, `#machine learning`, `#technology`
+
+---
+
+<a id="item-tech-news-18"></a>
+### [OpenAI Introduces Stereo Sound Generation in ChatGPT and Codex](https://telegram.me/gptupdates/44547) ⭐️ 7.0/10
+
+OpenAI has launched stereo sound generation capabilities within ChatGPT and Codex, specifically designed for game developers and content creators. This new feature allows users to generate and layer sound effects, ambient sounds, instrumental music, and synthetic speech in stereo, enhancing audio production workflows. However, it currently lacks an API for integration and is limited to text-to-audio functionality without the ability to upload or remix existing audio files.
+
+telegram · gptupdates · Dec 25, 09:04
+
+**「Introduction of Stereo Sound Generation」** OpenAI has launched a new text-to-audio model within ChatGPT and Codex, enabling users to generate and layer stereo sound effects, ambient sounds, instrumental music, and synthetic speech. This feature is particularly targeted at game developers and content creators, enhancing their audio production capabilities.
+
+**「Limitations for Audio Production」** The absence of an API means developers cannot programmatically integrate this sound generation feature into their workflows, limiting its use to the ChatGPT and Codex interfaces. Additionally, the feature does not support uploading user files or generating music with vocals, which may frustrate some users looking for more comprehensive audio production tools.
+
+<details><summary>References</summary>
+<ul>
+<li>Sound generation in ChatGPT and Codex - Announcements - OpenAI Developer Community</li>
+<li>ChatGPT and Codex can now generate sound effects, ambience and music | MLQ.ai</li>
+<li>OpenAI adds sound generation to ChatGPT and Codex for paid users — AI Chat Daily</li>
+
+</ul>
+</details>
+
+**Tags**: `#OpenAI`, `#audio generation`, `#ChatGPT`, `#Codex`, `#technology`
+
+---
+
+<a id="item-tech-news-19"></a>
+### [Elon Musk announces Grok 4.8 beta with new looped model](https://x.com/elonmusk/status/2136222634945790377) ⭐️ 7.0/10
+
+Elon Musk announced that the beta version of Grok 4.8 will be released shortly after Christmas, featuring a new 1.8-trillion-parameter &\#x27;looped&\#x27; model. This model enhances reasoning capabilities by allowing information to pass through the same layers multiple times, outperforming the previous 1.7-trillion unlooped version. Additionally, a larger 3.6-trillion-parameter looped model is currently in training and expected to be completed in about 20 days.
+
+telegram · gptupdates · Dec 25, 10:19
+
+**「Grok Model Development」** The Grok AI model has been evolving, with previous versions focusing on different parameter counts and architectures. Earlier reports indicated that Grok 4.8 was in beta testing as of December 3, 2026, and now it is confirmed that the upcoming beta will utilize a 1.8-trillion-parameter looped model, which enhances reasoning capabilities compared to the previous unlooped version.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://artificialintelligencefiles.com/news/grok-4-8-1-8t-looped-model-beta">Grok 4.8 Switches to 1.8T Looped Model, Beta Soon (2026)</a></li>
+<li><a href="https://www.gate.com/news/detail/grok-48-remains-in-beta-testing-as-of-december-3-2026-26053667">Grok 4.8 Remains in Beta Testing as of December 3, 2026</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#AI`, `#machine learning`, `#software engineering`, `#Elon Musk`, `#technology news`
+
+---
+
+<a id="item-tech-news-20"></a>
+### [Epic Games Envisions AI-Driven Game Development for GTA](https://telegram.me/gptupdates/44551) ⭐️ 7.0/10
+
+Epic Games COO Daniel Vogel claims that AI could enable the development of a game like GTA in just three to four months with a small team. He suggests that AI will soon manage much of the technical work involved in creating expansive open worlds and character interactions. However, critics argue that while AI can generate individual game elements, it cannot replicate the human creativity essential for crafting a cohesive and engaging gaming experience.
+
+telegram · gptupdates · Dec 25, 11:06
+
+**「Debate on AI&\#x27;s Creative Limitations」** The discussion around AI&\#x27;s potential in game development reflects ongoing debates about the limitations of generative AI in creative fields. While AI can assist in technical aspects, the unique storytelling and intricate design that define successful games like GTA are rooted in human creativity.
+
+**「Implications for Game Development」** If AI can significantly reduce development time for complex games, it may lead to a shift in how studios approach game creation. However, the reliance on AI for creative processes could risk diminishing the unique artistic vision that characterizes major franchises.
+
+**Tags**: `#AI`, `#Game Development`, `#Epic Games`, `#GTA`, `#Technology`
+
+---
+
+<a id="item-tech-news-21"></a>
+### [Tencent Releases Hy4.1 Flash AI Model for Document Analysis](http://huggingface.co/tencent/Hy4.1-flash) ⭐️ 7.0/10
+
+Tencent has released its multimodal AI model, Hy4.1 Flash, for document analysis and layout generation on Hugging Face. The model features 220 billion parameters, processing 12 billion parameters per token, and can handle a context window of up to 1 million tokens. An INT4 version is also available, which represents each model value with 4 bits.
+
+telegram · gptupdates · Dec 25, 11:15
+
+**「Understanding Multimodal AI Models」** Multimodal AI models are designed to process and generate content across different types of data, such as text and images. This release builds on the growing trend of AI models that can analyze complex documents and generate layouts, enhancing productivity in various applications.
+
+**Tags**: `#Artificial Intelligence`, `#Open Models`, `#Multimodal AI`
 
 ---
